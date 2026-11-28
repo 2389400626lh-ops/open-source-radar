@@ -1,10 +1,10 @@
 # JavaScript issues
 
-**152** open issues (53 labeled for beginners) across **62** active JavaScript projects.
+**157** open issues (53 labeled for beginners) across **62** active JavaScript projects.
 
 [JavaScript quickstart](../../languages/javascript.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/javascript.xml)
 
-> Updated automatically on **2026-11-28 15:01 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-28 23:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Long list of errors with Cordova-IOS on a new app install](https://github.com/meteor/meteor/issues/12682) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
+| [Module imports not working properly](https://github.com/meteor/meteor/issues/13737) 💬 16 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
+| [Building fails on Windows with the same SCSS files that work on Linux](https://github.com/meteor/meteor/issues/13514) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
+| ['//modules.exports...' causes 'Unexpected reserved word 'await'.' in module with nested require/await](https://github.com/meteor/meteor/issues/13513) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
+| [After testing a package, trying to run your app produces a series of errors](https://github.com/meteor/meteor/issues/12874) 💬 6 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [Meteor.loginWithPassword should have a similar signature as Accounts.createUser](https://github.com/meteor/meteor/issues/13069) 💬 11 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟢 beginner | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [\[BUG\]: Background image is rendered at an incorrect size after box zoom followed by mouse wheel zoom out](https://github.com/plotly/plotly.js/issues/7914) 💬 9 | [plotly/plotly.js](https://github.com/plotly/plotly.js) | 18.4k | 🟢 beginner | 2026-11-27 | ⚠️ AI restricted · [📘 guide](https://github.com/plotly/plotly.js/blob/HEAD/CONTRIBUTING.md) |
 | [\[ACTION\]](https://github.com/PipedreamHQ/pipedream/issues/22674) | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-11-26 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
@@ -79,7 +84,6 @@
 | [Deprecate 'aws config credentials' command](https://github.com/serverless/serverless/issues/11763) 💬 12 | [serverless/serverless](https://github.com/serverless/serverless) | 46.9k | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/serverless/serverless/blob/HEAD/CONTRIBUTING.md) |
 | [\[ACTION\]](https://github.com/PipedreamHQ/pipedream/issues/22275) | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-10-16 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
 | [Show resize handles on hover](https://github.com/bpmn-io/bpmn-js/issues/561) 💬 4 | [bpmn-io/bpmn-js](https://github.com/bpmn-io/bpmn-js) | 9.8k | 🟡 help wanted | 2026-10-14 | [📘 guide](https://github.com/bpmn-io/bpmn-js/blob/HEAD/.github/CONTRIBUTING.md) |
-| [Add a note for Windows 10 Firefox users to playready.html](https://github.com/Dash-Industry-Forum/dash.js/issues/4753) 💬 6 | [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) | 5.6k | 🟢 beginner | 2026-10-13 | [📘 guide](https://github.com/Dash-Industry-Forum/dash.js/blob/HEAD/CONTRIBUTING.md) |
 | [animate() in Chrome triggers hundreds of HTTP requests](https://github.com/jquery/jquery/issues/4968) 💬 9 | [jquery/jquery](https://github.com/jquery/jquery) | 60k | 🟡 help wanted | 2026-10-12 | ✍️ CLA · [📘 guide](https://github.com/jquery/jquery/blob/HEAD/CONTRIBUTING.md) |
 | [\[Help\] 换域名了，原域名没了，改绑新域名，怎么重新初始化？ 或怎么改？](https://github.com/maillab/cloud-mail/issues/593) 💬 1 | [maillab/cloud-mail](https://github.com/maillab/cloud-mail) | 16.6k | 🟡 help wanted | 2026-10-12 |  |
 | [\[riddle_quiz_maker\] Update app metadata: description, logo and MCP URL](https://github.com/PipedreamHQ/pipedream/issues/21717) 💬 3 | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-10-12 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
@@ -112,6 +116,7 @@
 | [Generate PDF/A compliant document](https://github.com/parallax/jsPDF/issues/2882) 💬 6 | [parallax/jsPDF](https://github.com/parallax/jsPDF) | 31.3k | 🟡 help wanted | 2026-09-03 | [📘 guide](https://github.com/parallax/jsPDF/blob/HEAD/CONTRIBUTING.md) |
 | [Backmerging Module Federation v2](https://github.com/webpack/webpack/issues/18809) 💬 20 | [webpack/webpack](https://github.com/webpack/webpack) | 66k | 🟡 help wanted | 2026-09-02 | [📘 guide](https://github.com/webpack/webpack/blob/HEAD/CONTRIBUTING.md) |
 | [📝 Docs: Give props to non-OpenCollective sponsors, services](https://github.com/mochajs/mocha/issues/3627) 💬 7 | [mochajs/mocha](https://github.com/mochajs/mocha) | 22.9k | 🟢 beginner | 2026-09-02 | ✍️ CLA · [📘 guide](https://github.com/mochajs/mocha/blob/HEAD/.github/CONTRIBUTING.md) |
+| [\[Feature Request\] Support for font customization / adding font settings](https://github.com/HarnessMD/munder-difflin/issues/95) 💬 1 | [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) | 10.1k | 🟢 beginner | 2026-09-02 | [📘 guide](https://github.com/HarnessMD/munder-difflin/blob/HEAD/CONTRIBUTING.md) |
 | [Simplify vm.Module](https://github.com/nodejs/node/issues/43899) 💬 8 | [nodejs/node](https://github.com/nodejs/node) | 123.9k | 🟡 help wanted | 2026-09-01 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nodejs/node/blob/HEAD/CONTRIBUTING.md) |
 | [Option to have a shared V8 library?](https://github.com/nodejs/node/issues/53509) 💬 17 | [nodejs/node](https://github.com/nodejs/node) | 123.9k | 🟡 help wanted | 2026-09-01 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nodejs/node/blob/HEAD/CONTRIBUTING.md) |
 | [Responsive images generated with contain fit and an aspect ratio that causes pillarboxing are missing high re…](https://github.com/gatsbyjs/gatsby/issues/33647) 💬 11 | [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 55.9k | 🟡 help wanted | 2026-09-01 | [📘 guide](https://github.com/gatsbyjs/gatsby/blob/HEAD/CONTRIBUTING.md) |

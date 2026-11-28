@@ -3564,7 +3564,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-15T13:23:53+00:00"
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "HaschekSolutions/pictshare": {
     "ai": "none",
@@ -11376,7 +11376,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-02T14:20:38+00:00"
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "apache/pulsar-manager": {
     "ai": "none",
@@ -21840,7 +21840,7 @@
       ".github/CONTRIBUTING.md",
       ".github/pull_request_template.md"
     ],
-    "scanned_at": "2026-10-26T22:03:09+00:00"
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "hashicorp/nomad": {
     "ai": "none",
@@ -23495,7 +23495,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-26T22:05:27+00:00"
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "itzg/docker-minecraft-bedrock-server": {
     "ai": "none",
@@ -26308,6 +26308,17 @@
     "dco": false,
     "files": [],
     "scanned_at": "2026-10-22T21:01:09+00:00"
+  },
+  "lloydmeta/enumeratum": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      "AGENTS.md",
+      "CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "lobsters/lobsters": {
     "ai": "none",
@@ -40582,7 +40593,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-03T13:39:28+00:00"
+    "scanned_at": "2026-11-28T23:24:57+00:00"
   },
   "valyala/fasthttp": {
     "ai": "none",

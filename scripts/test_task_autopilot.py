@@ -87,6 +87,32 @@ class TaskAutopilotTests(unittest.TestCase):
         self.assertIn("`guide/bn/glossary.md`", body)
         self.assertIn("/claim", body)
 
+    def test_body_for_chapter_five_mentions_previous_chapter_and_guide_readme(self):
+        body = ap.body_for("vi", "05-first-pull-request.md", "Vietnamese")
+        self.assertIn("`guide/vi/04-find-an-issue.md`", body)
+        self.assertIn("`guide/README.md`", body)
+        self.assertIn("next", body.lower())
+
+    def test_body_skips_next_link_for_chapter_one_glossary_and_faq(self):
+        for page in ("01-why-contribute.md", "glossary.md", "faq.md"):
+            with self.subTest(page=page):
+                body = ap.body_for("bn", page, "Bengali")
+                self.assertIn("`guide/README.md`", body)
+                self.assertNotIn("next", body.lower())
+
+    def test_body_skips_next_link_when_previous_chapter_is_not_translated(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "guide" / "xx").mkdir(parents=True)
+            for name in ("01-why-contribute.md", "02-setup.md", "03-choose-a-project.md"):
+                (root / "guide" / name).write_text("# x\n")
+            (root / "guide" / "xx" / "01-why-contribute.md").write_text("# x\n")
+            body = ap.body_for("xx", "02-setup.md", "Test", root)
+            self.assertIn("`guide/xx/01-why-contribute.md`", body)
+            body = ap.body_for("xx", "03-choose-a-project.md", "Test", root)
+            self.assertNotIn("next", body.lower())
+            self.assertIn("`guide/README.md`", body)
+
 
 if __name__ == "__main__":
     unittest.main()

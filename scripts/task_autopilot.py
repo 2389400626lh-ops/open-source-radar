@@ -70,17 +70,38 @@ def missing_translations(root: Path = ROOT) -> list[tuple[str, str]]:
     return [task for round_ in zip_longest(*per_language) for task in round_ if task]
 
 
-def body_for(folder: str, page: str, language: str) -> str:
+def previous_chapter(page: str, root: Path = ROOT) -> str | None:
+    """Previous numbered English chapter filename, or None for chapter 1 and non-numbered pages."""
+    number, sep, _ = page.partition("-")
+    if not sep or not number.isdigit() or int(number) <= 1:
+        return None
+    prefix = f"{int(number) - 1:02d}-"
+    matches = sorted((root / "guide").glob(f"{prefix}*.md"))
+    return matches[0].name if matches else None
+
+
+def body_for(folder: str, page: str, language: str, root: Path = ROOT) -> str:
     target = f"guide/{folder}/{page}"
+    steps = [
+        "- Keep the headings, code, commands and link targets. Links to pages that aren't translated yet "
+        "point to the English files (`../05-first-pull-request.md` and so on), links to the repo root need "
+        "`../../`",
+        f"- Add the page to the table in `guide/{folder}/README.md`",
+        "- Update the chapter list in `guide/README.md`",
+    ]
+    prev = previous_chapter(page, root)
+    # Only when that chapter is already translated; otherwise the "next" link lives in the English file.
+    if prev and (root / "guide" / folder / prev).exists():
+        steps.append(f'- Point the "next" link at the end of `guide/{folder}/{prev}` at `{page}`')
+    steps.append(
+        f"- Natural {language} is better than word-for-word. Technical words people actually say in English "
+        "can stay English"
+    )
+    checklist = "\n".join(steps)
     return (
         f"Translate `guide/{page}` to {language} as `{target}`.\n\n"
         "What to do:\n"
-        f"- Keep the headings, code, commands and link targets. Links to pages that aren't translated yet "
-        f"point to the English files (`../05-first-pull-request.md` and so on), links to the repo root need "
-        f"`../../`\n"
-        f"- Add the page to the table in `guide/{folder}/README.md`\n"
-        f"- Natural {language} is better than word-for-word. Technical words people actually say in English "
-        "can stay English\n\n"
+        f"{checklist}\n\n"
         "To test: open the file on your branch on GitHub and click every link. The Markdown link check in CI "
         "covers it too.\n\n"
         "Comment `/claim` to take it (you get assigned right away)."

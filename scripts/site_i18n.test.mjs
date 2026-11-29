@@ -6,13 +6,23 @@ import vm from "node:vm";
 const i18nSource = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
 const indexSource = readFileSync(new URL("../site/index.html", import.meta.url), "utf8");
 
-function loadI18n(requestedLocale, navigator = { language: "en" }) {
-  const select = { value: "", addEventListener() { } };
+function loadI18n(
+  requestedLocale,
+  navigator = { language: "en" },
+  storage = { getItem: () => requestedLocale, setItem() { } },
+  page = {},
+) {
+  const select = {
+    value: "",
+    addEventListener(type, listener) { if (type === "change") page.change = () => listener(); },
+  };
+  page.select = select;
+  page.reloads = 0;
   const context = {
     window: {},
     navigator,
-    localStorage: { getItem: () => requestedLocale, setItem() { } },
-    location: { reload() { } },
+    localStorage: storage,
+    location: { reload() { page.reloads += 1; } },
     document: {
       documentElement: {},
       getElementById: () => select,
@@ -156,6 +166,39 @@ test("the first supported browser language wins", () => {
 test("browser languages fall back to navigator.language, then English", () => {
   assert.equal(loadI18n(null, { language: "fr-CA" }).locale, "fr");
   assert.equal(loadI18n(null, { language: "pa", languages: ["pa", "ta"] }).locale, "en");
+});
+
+test("unavailable storage falls back to browser languages", () => {
+  const unavailableStorage = {
+    getItem() {
+      throw new Error("storage unavailable");
+    },
+    setItem() {},
+  };
+
+  assert.equal(
+    loadI18n(null, { language: "pt-BR" }, unavailableStorage).locale,
+    "pt"
+  );
+});
+
+test("picking a language still reloads when storage rejects the write", () => {
+  const saved = [];
+  const fullStorage = {
+    getItem: () => null,
+    setItem(key, value) {
+      saved.push([key, value]);
+      throw new Error("QuotaExceededError");
+    },
+  };
+  const page = {};
+  assert.equal(loadI18n(null, { language: "de-AT" }, fullStorage, page).locale, "de");
+  assert.equal(page.select.value, "de");
+
+  page.select.value = "ja";
+  assert.doesNotThrow(() => page.change());
+  assert.deepEqual(saved, [["radar-locale", "ja"]]);
+  assert.equal(page.reloads, 1);
 });
 
 test("a saved choice beats the browser languages", () => {

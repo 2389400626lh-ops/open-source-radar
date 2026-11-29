@@ -14,7 +14,7 @@
 | 6 | [শুরু করার আগে যে নিয়মগুলো যাচাই করবেন](06-rules-before-you-start.md) |
 | 7 | [মেইনটেইনারদের সঙ্গে যোগাযোগ](07-communication.md) |
 | 8 | [Reviews, feedback and rejection](../08-reviews.md) (English) |
-| 9 | [Keep going](../09-keep-going.md) (English) |
+| 9 | [এগিয়ে চলুন](09-keep-going.md) |
 | 10 | [একটি codebase পড়া](10-reading-a-codebase.md) |
 
 এটিও কাজে লাগবে:

@@ -1,10 +1,10 @@
 # C# issues
 
-**281** open issues (66 labeled for beginners) across **80** active C# projects.
+**279** open issues (65 labeled for beginners) across **80** active C# projects.
 
 [C# quickstart](../../languages/csharp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-11-29 15:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 23:58 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,13 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [\[API Proposal\]: Introduce an intrinsic for more efficient lambda generation](https://github.com/dotnet/runtime/issues/85014) 💬 65 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Address race in PerformanceCounterLib](https://github.com/dotnet/runtime/issues/90803) 💬 11 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Reflection on enums creates instances of open generic types](https://github.com/dotnet/runtime/issues/7976) 💬 19 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
+| [\[API Proposal\]: Introduce an intrinsic for more efficient lambda generation](https://github.com/dotnet/runtime/issues/85014) 💬 65 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Perf-trap with 'IBinaryInteger&lt;T&gt;.WriteLittleEndian'](https://github.com/dotnet/runtime/issues/77969) 💬 6 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [MudTextField with Mask enabled has unexpected behavior on mobile browsers](https://github.com/MudBlazor/MudBlazor/issues/4487) 💬 32 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Allow MudTable Virtualize mode to fetch data from server using ItemsProvider](https://github.com/MudBlazor/MudBlazor/issues/5309) 💬 18 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-29 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
+| [Are there no arm64 Vulkan libs in Linux or Windows runtimes?](https://github.com/SciSharp/LLamaSharp/issues/1495) 💬 1 | [SciSharp/LLamaSharp](https://github.com/SciSharp/LLamaSharp) | 3.8k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/SciSharp/LLamaSharp/blob/HEAD/CONTRIBUTING.md) |
 | ['IDE0031 Use null propagation' incorrectly suggested for LINQ expression with left join (DefaultIfEmpty)](https://github.com/dotnet/roslyn/issues/47788) 💬 3 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Target-typed expressions with nested elements/branches don't get converted when one of nested expressions is…](https://github.com/dotnet/roslyn/issues/81365) 💬 1 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-28 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [lz4 as compression method](https://github.com/duplicati/duplicati/issues/2575) 💬 19 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | 🟡 help wanted | 2026-11-28 |  |
@@ -90,7 +91,6 @@
 | ['ref var' incorrectly infers a nullable type](https://github.com/dotnet/roslyn/issues/42018) 💬 4 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-15 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Under .NET 8+ provide an analyzer promoting TimeProvider against direct use of DateTime.Now/UtcNow](https://github.com/dotnet/roslynator/issues/1651) 💬 1 | [dotnet/roslynator](https://github.com/dotnet/roslynator) | 3.5k | 🟡 help wanted | 2026-11-15 | [📘 guide](https://github.com/dotnet/roslynator/blob/HEAD/CONTRIBUTING.md) |
 | [Customize the Papercut inbox](https://github.com/ChangemakerStudios/Papercut-SMTP/issues/250) 💬 5 | [ChangemakerStudios/Papercut-SMTP](https://github.com/ChangemakerStudios/Papercut-SMTP) | 3.3k | 🟡 help wanted | 2026-11-15 |  |
-| [Add ability for MudCardContent to behave as MudGrid](https://github.com/MudBlazor/MudBlazor/issues/7974) | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Buffered FileStream incorrectly reads past end of FileStream, causing IOException on raw disk device streams.](https://github.com/dotnet/runtime/issues/122521) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Update all possible %result% text messages/errors/warning with quotation marks (") to single quotation marks…](https://github.com/duplicati/duplicati/issues/2493) 💬 1 | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | 🟡 help wanted | 2026-11-13 |  |
 | [Add GrainCancellationTokenSource.Cancel(CancellationToken) overload](https://github.com/dotnet/orleans/issues/8634) 💬 1 | [dotnet/orleans](https://github.com/dotnet/orleans) | 10.9k | 🟡 help wanted | 2026-11-13 | ✍️ CLA · [📘 guide](https://github.com/dotnet/orleans/blob/HEAD/CONTRIBUTING.md) |
@@ -119,7 +119,6 @@
 | [\[Docs\] Mapping (Xamarin.Essentials)/.NET MAUI Platform APIs to WinRT APIs](https://github.com/unoplatform/uno/issues/16665) 💬 6 | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-11-07 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [\[2.X\] Tracking issue for RID-related binary loading issues on Linux](https://github.com/dotnet/Silk.NET/issues/2610) 💬 2 | [dotnet/Silk.NET](https://github.com/dotnet/Silk.NET) | 5.3k | 🟢 beginner | 2026-11-07 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/dotnet/Silk.NET/blob/HEAD/CONTRIBUTING.md) |
 | [Choose the language for the $title](https://github.com/Tyrrrz/YoutubeDownloader/issues/817) 💬 1 | [Tyrrrz/YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | 16.8k | 🟡 help wanted | 2026-11-06 |  |
-| [Add properties to MudTextField for spellcheck, autocorrect and autocapitalize](https://github.com/MudBlazor/MudBlazor/issues/6214) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟢 beginner | 2026-11-06 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [Add support for 'OAuth2Manager'](https://github.com/unoplatform/uno/issues/19787) 💬 14 | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟡 help wanted | 2026-11-06 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [Crash just after loading screen due to 'ERROR: Parameter "tex" is null'](https://github.com/Revolutionary-Games/Thrive/issues/6981) 💬 12 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟡 help wanted | 2026-11-06 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [JIT bit test is not recognized for pattern matching syntax](https://github.com/dotnet/runtime/issues/107801) 💬 3 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-05 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
@@ -204,7 +203,7 @@
 | [Add OnBindingContextChanging](https://github.com/dotnet/maui/issues/24804) 💬 6 | [dotnet/maui](https://github.com/dotnet/maui) | 23.3k | 🟢 beginner | 2026-09-27 | ✍️ CLA · [📘 guide](https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add option to Dump service and config summary](https://github.com/winsw/winsw/issues/193) 💬 2 | [winsw/winsw](https://github.com/winsw/winsw) | 14.5k | 🟢 beginner | 2026-09-27 | [📘 guide](https://github.com/winsw/winsw/blob/HEAD/CONTRIBUTING.md) |
 | [Clean up csproj files](https://github.com/dotnet/eShop/issues/26) 💬 3 | [dotnet/eShop](https://github.com/dotnet/eShop) | 11k | 🟢 beginner | 2026-09-26 | [📘 guide](https://github.com/dotnet/eShop/blob/HEAD/CONTRIBUTING.md) |
-| [Resize the window on startup](https://github.com/microsoft/WinUI-Gallery/issues/1606) 💬 17 | [microsoft/WinUI-Gallery](https://github.com/microsoft/WinUI-Gallery) | 3.7k | 🟡 help wanted | 2026-09-26 | ✍️ CLA · [📘 guide](https://github.com/microsoft/WinUI-Gallery/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Resize the window on startup](https://github.com/microsoft/WinUI-Gallery/issues/1606) 💬 17 | [microsoft/WinUI-Gallery](https://github.com/microsoft/WinUI-Gallery) | 3.8k | 🟡 help wanted | 2026-09-26 | ✍️ CLA · [📘 guide](https://github.com/microsoft/WinUI-Gallery/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Blocker: Unable to differentiate "10moons" tablets](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/4345) 💬 2 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.3k | 🟡 help wanted | 2026-09-25 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
 | [Add unit tests to System.ComponentModel.Design.* components](https://github.com/dotnet/winforms/issues/715) 💬 5 | [dotnet/winforms](https://github.com/dotnet/winforms) | 4.9k | 🟢 beginner | 2026-09-24 | [📘 guide](https://github.com/dotnet/winforms/blob/HEAD/CONTRIBUTING.md) |
 | [Add unrestricted panning](https://github.com/Ruben2776/PicView/issues/381) | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.8k | 🟡 help wanted | 2026-09-24 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
@@ -212,5 +211,6 @@
 | [Cursor flickering on Wayland: Repeated proximity-out/in events while hovering stationary.](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/4936) 💬 17 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.3k | 🟡 help wanted | 2026-09-22 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
 | [JXL color management incorrectly applied](https://github.com/Ruben2776/PicView/issues/331) 💬 3 | [Ruben2776/PicView](https://github.com/Ruben2776/PicView) | 3.8k | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/Ruben2776/PicView/blob/HEAD/CONTRIBUTING.md) |
 | [In App Purchase Documentation (macOS)](https://github.com/dotnet/macios/issues/8870) 💬 1 | [dotnet/macios](https://github.com/dotnet/macios) | 2.9k | 🟡 help wanted | 2026-09-22 |  |
+| [Cannot combine OneVersusAll with FieldAwareFactorizationMachine](https://github.com/dotnet/machinelearning/issues/590) 💬 9 | [dotnet/machinelearning](https://github.com/dotnet/machinelearning) | 9.4k | 🟡 help wanted | 2026-09-21 | ✍️ CLA · [📘 guide](https://github.com/dotnet/machinelearning/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 281 on the website.
+Showing the 200 most recently updated. See all 279 on the website.

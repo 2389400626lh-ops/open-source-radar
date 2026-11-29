@@ -15021,7 +15021,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-26T11:25:57+00:00"
+    "scanned_at": "2026-11-29T23:51:43+00:00"
   },
   "compnerd/swift-win32": {
     "ai": "none",
@@ -25888,7 +25888,15 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-13T23:17:58+00:00"
+    "scanned_at": "2026-11-29T23:51:43+00:00"
+  },
+  "lh3/minimap2": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [],
+    "scanned_at": "2026-11-29T23:51:43+00:00"
   },
   "libgdx/libgdx": {
     "ai": "none",
@@ -28090,7 +28098,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-20T14:44:44+00:00"
+    "scanned_at": "2026-11-29T23:51:43+00:00"
   },
   "microsoft/msquic": {
     "ai": "none",
@@ -28121,7 +28129,7 @@
     "files": [
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-11-22T14:00:31+00:00"
+    "scanned_at": "2026-11-29T23:51:43+00:00"
   },
   "microsoft/react-native-windows": {
     "ai": "none",
@@ -28132,7 +28140,7 @@
       ".github/pull_request_template.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-22T14:00:33+00:00"
+    "scanned_at": "2026-11-29T23:51:43+00:00"
   },
   "microsoft/sbom-tool": {
     "ai": "none",
@@ -41425,7 +41433,7 @@
       "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-27T11:26:20+00:00"
+    "scanned_at": "2026-11-29T23:51:44+00:00"
   },
   "webmozarts/assert": {
     "ai": "none",

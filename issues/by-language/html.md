@@ -1,10 +1,10 @@
 # HTML issues
 
-**75** open issues (25 labeled for beginners) across **29** active HTML projects.
+**78** open issues (24 labeled for beginners) across **29** active HTML projects.
 
 [HTML quickstart](../../languages/html-css.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/html.xml)
 
-> Updated automatically on **2026-11-29 15:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 23:58 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Anthropic HTTP agent reports exit 0 after SSE errors or premature EOF](https://github.com/nexu-io/html-video/issues/95) 💬 4 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 4.9k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
+| [🤖 Code Audit: 26 potential issue(s) found](https://github.com/nexu-io/html-video/issues/57) 💬 7 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 4.9k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [\[Initiative\]: Cloud Native Business Continuity: whitepaper and best practices](https://github.com/cncf/toc/issues/1779) 💬 14 | [cncf/toc](https://github.com/cncf/toc) | 1.9k | 🟡 help wanted | 2026-11-25 | [📘 guide](https://github.com/cncf/toc/blob/HEAD/CONTRIBUTING.md) |
 | [Add higher-level ops (mark_intersection / label) so the model doesn't compute coordinates](https://github.com/molly554/whiteboard-ai-tutor/issues/7) 💬 2 | [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) | 581 | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/molly554/whiteboard-ai-tutor/blob/HEAD/CONTRIBUTING.md) |
 | [Document player font fallback on macOS or Linux](https://github.com/molly554/whiteboard-ai-tutor/issues/5) | [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) | 581 | 🟢 beginner | 2026-11-23 | [📘 guide](https://github.com/molly554/whiteboard-ai-tutor/blob/HEAD/CONTRIBUTING.md) |
@@ -20,7 +22,6 @@
 | [document using Contour with an ALB](https://github.com/projectcontour/contour/issues/5939) 💬 1 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-11-17 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [New scraper: 'laag' (Louisiana Attorney General opinions)](https://github.com/freelawproject/juriscraper/issues/2355) | [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | 667 | 🟢 beginner | 2026-11-17 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/freelawproject/juriscraper/blob/HEAD/CONTRIBUTING.md) |
 | [Gallery: contribute a business card design to awesome-open-design](https://github.com/feimacode/open-design-agent-kit/issues/147) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
-| [Add a WeChat article cover format](https://github.com/feimacode/open-design-agent-kit/issues/144) | [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | 1.2k | 🟢 beginner | 2026-11-13 | [📘 guide](https://github.com/feimacode/open-design-agent-kit/blob/HEAD/CONTRIBUTING.md) |
 | [Very high CPU usage while the GUI is open since EasyEffects 8.x](https://github.com/wwmm/easyeffects/issues/4652) 💬 71 | [wwmm/easyeffects](https://github.com/wwmm/easyeffects) | 10.6k | 🟡 help wanted | 2026-11-11 |  |
 | [\[HELP\] Cannot create Folder on WebDav Server over Reverse Proxy](https://github.com/tobychui/zoraxy/issues/1361) 💬 1 | [tobychui/zoraxy](https://github.com/tobychui/zoraxy) | 5.6k | 🟡 help wanted | 2026-11-10 |  |
 | [emoji request: vegan symbol (Ⓥ) and vegetarian indicator](https://github.com/hfg-gmuend/openmoji/issues/620) 💬 5 | [hfg-gmuend/openmoji](https://github.com/hfg-gmuend/openmoji) | 4.6k | 🟡 help wanted | 2026-11-05 | [📘 guide](https://github.com/hfg-gmuend/openmoji/blob/HEAD/CONTRIBUTING.md) |
@@ -37,7 +38,6 @@
 | [\[Marketplace\] Add Strapi plugin](https://github.com/ToolJet/ToolJet/issues/18232) 💬 8 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.3k | 🟡 help wanted | 2026-10-23 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Paddle plugin](https://github.com/ToolJet/ToolJet/issues/18235) 💬 2 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.3k | 🟡 help wanted | 2026-10-23 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [Service Worker Offline](https://github.com/TandoorRecipes/recipes/issues/621) 💬 6 | [TandoorRecipes/recipes](https://github.com/TandoorRecipes/recipes) | 8.8k | 🟢 beginner | 2026-10-23 |  |
-| [\[ja\] Translate docs/concepts/scheduling-eviction/workload-aware-preemption.md into Japanese](https://github.com/kubernetes/website/issues/58148) 💬 3 | [kubernetes/website](https://github.com/kubernetes/website) | 5.4k | 🟡 help wanted | 2026-10-23 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [\[ja\] Translate docs/concepts/extend-kubernetes/compute-storage-net/device-plugins.md into Japanese](https://github.com/kubernetes/website/issues/58143) 💬 3 | [kubernetes/website](https://github.com/kubernetes/website) | 5.4k | 🟡 help wanted | 2026-10-23 | [📘 guide](https://github.com/kubernetes/website/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Zoho Desk plugin](https://github.com/ToolJet/ToolJet/issues/18225) 💬 4 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.3k | 🟡 help wanted | 2026-10-22 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
 | [\[Marketplace\] Add Zoho Inventory plugin](https://github.com/ToolJet/ToolJet/issues/18226) 💬 1 | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) | 41.3k | 🟡 help wanted | 2026-10-21 | 🤖 disclose AI use · [📘 guide](https://github.com/ToolJet/ToolJet/blob/HEAD/CONTRIBUTING.md) |
@@ -74,6 +74,7 @@
 | ["determine the value of a named property" should not imply a new object each time](https://github.com/whatwg/html/issues/5266) 💬 13 | [whatwg/html](https://github.com/whatwg/html) | 9.5k | 🟢 beginner | 2026-06-26 | [📘 guide](https://github.com/whatwg/html/blob/HEAD/.github/CONTRIBUTING.md) |
 | [CORE-AAM has "user agents must not expose non-global, not support attributes on roles", but there is no relat…](https://github.com/w3c/aria/issues/2168) 💬 2 | [w3c/aria](https://github.com/w3c/aria) | 761 | 🟢 beginner | 2026-06-23 | [📘 guide](https://github.com/w3c/aria/blob/HEAD/CONTRIBUTING.md) |
 | [Axe-core's d.ts file is incomplete](https://github.com/dequelabs/axe-core/issues/4241) 💬 4 | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7.9k | 🟡 help wanted | 2026-06-21 | ✍️ CLA · [📘 guide](https://github.com/dequelabs/axe-core/blob/HEAD/CONTRIBUTING.md) |
+| [Windows下启动项目会找不到agent](https://github.com/nexu-io/html-video/issues/7) 💬 16 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 4.9k | 🟡 help wanted | 2026-06-21 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
 | [support Podman for local development](https://github.com/projectcontour/contour/issues/5261) 💬 1 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-06-18 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [Supporting BackendTLS for TLSRoute](https://github.com/projectcontour/contour/issues/6136) 💬 2 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-06-18 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [E2Es: improve verification that the correct backend service is being hit.](https://github.com/projectcontour/contour/issues/6253) 💬 1 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-06-18 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
@@ -87,3 +88,5 @@
 | [\[Worlds Without Number\] Text is barely readable/showing the wrong color in the roll macro window](https://github.com/Roll20/roll20-character-sheets/issues/13773) 💬 3 | [Roll20/roll20-character-sheets](https://github.com/Roll20/roll20-character-sheets) | 1.2k | 🟢 beginner | 2026-06-10 |  |
 | [Ability to specify custom error page](https://github.com/projectcontour/contour/issues/320) 💬 16 | [projectcontour/contour](https://github.com/projectcontour/contour) | 4k | 🟡 help wanted | 2026-06-07 | 🔏 DCO · [📘 guide](https://github.com/projectcontour/contour/blob/HEAD/CONTRIBUTING.md) |
 | [Update theme demo site screenshots](https://github.com/hugo-sid/hugo-blog-awesome/issues/226) | [hugo-sid/hugo-blog-awesome](https://github.com/hugo-sid/hugo-blog-awesome) | 812 | 🟢 beginner | 2026-06-07 | [📘 guide](https://github.com/hugo-sid/hugo-blog-awesome/blob/HEAD/CONTRIBUTING.md) |
+| [中文对话产生乱码(可修)](https://github.com/nexu-io/html-video/issues/9) 💬 7 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 4.9k | 🟡 help wanted | 2026-06-06 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |
+| [项目的html排版过程中会有严重的headline字体过小的问题](https://github.com/nexu-io/html-video/issues/8) 💬 4 | [nexu-io/html-video](https://github.com/nexu-io/html-video) | 4.9k | 🟡 help wanted | 2026-06-05 | ✍️ CLA · [📘 guide](https://github.com/nexu-io/html-video/blob/HEAD/CONTRIBUTING.md) |

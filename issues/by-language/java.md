@@ -1,10 +1,10 @@
 # Java issues
 
-**246** open issues (95 labeled for beginners) across **79** active Java projects.
+**244** open issues (96 labeled for beginners) across **77** active Java projects.
 
 [Java quickstart](../../languages/java.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-11-29 15:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 23:58 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,14 +14,14 @@
 | --- | --- | ---: | --- | --- | --- |
 | [edge 浏览器客户端进入编辑模式后, 无法进行选中文字以及编辑文字](https://github.com/apolloconfig/apollo/issues/5185) 💬 1 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 29.8k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/apolloconfig/apollo/blob/HEAD/CONTRIBUTING.md) |
 | [\[systemd\] Refusing to accept PID outside of service control group, acquired through unsafe symlink chain](https://github.com/apolloconfig/apollo/issues/5258) 💬 4 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | 29.8k | 🟡 help wanted | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/apolloconfig/apollo/blob/HEAD/CONTRIBUTING.md) |
-| [\[Bug\]\[Zeta\] updateStatus swallows terminal IMap write failures while isNoErrorCompleted trusts the IMap state](https://github.com/apache/seatunnel/issues/13324) 💬 17 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-29 | ✍️ CLA |
+| [MongoDB DELETE removes the wrong rows on a collection with a case-insensitive collation](https://github.com/trinodb/trino/issues/32459) | [trinodb/trino](https://github.com/trinodb/trino) | 13.6k | 🟢 beginner | 2026-11-29 | ✍️ CLA · [📘 guide](https://github.com/trinodb/trino/blob/HEAD/.github/CONTRIBUTING.md) |
+| [\[Bug\]\[Zeta\] updateStatus swallows terminal IMap write failures while isNoErrorCompleted trusts the IMap state](https://github.com/apache/seatunnel/issues/13324) 💬 18 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-29 | ✍️ CLA |
 | [Online报表支持任意查询条件和参数查询条件](https://github.com/jeecgboot/jimureport/issues/4855) | [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) | 8.6k | 🟡 help wanted | 2026-11-29 |  |
 | [\[FEATURE\] shortcut for switching camera](https://github.com/anonfaded/FadCam/issues/99) 💬 3 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 2.9k | 🟢 beginner | 2026-11-29 |  |
 | [TLC can miss invariant violations when primed '@' is used in 'EXCEPT'](https://github.com/tlaplus/tlaplus/issues/1521) 💬 3 | [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) | 3.3k | 🟡 help wanted | 2026-11-28 | 🔏 DCO · [📘 guide](https://github.com/tlaplus/tlaplus/blob/HEAD/CONTRIBUTING.md) |
 | [Online报表支持任意查询条件和参数查询条件](https://github.com/jeecgboot/JeecgBoot/issues/9924) 💬 1 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48.7k | 🟡 help wanted | 2026-11-27 |  |
 | [\[Circuit Breaker\] resilience4j-spring-boot2 - CallNotPermittedException is thrown three times for a single re…](https://github.com/resilience4j/resilience4j/issues/1653) 💬 4 | [resilience4j/resilience4j](https://github.com/resilience4j/resilience4j) | 10.8k | 🟡 help wanted | 2026-11-27 |  |
 | [\[Bug\] Template fill fails to replace nested placeholder values correctly](https://github.com/apache/fesod/issues/295) 💬 3 | [apache/fesod](https://github.com/apache/fesod) | 6.3k | 🟡 help wanted | 2026-11-27 | ✍️ CLA · [📘 guide](https://github.com/apache/fesod/blob/HEAD/CONTRIBUTING.md) |
-| [Move off the Maven API deprecated since Maven 3](https://github.com/apache/maven-mvnd/issues/1967) | [apache/maven-mvnd](https://github.com/apache/maven-mvnd) | 3.5k | 🟡 help wanted | 2026-11-27 | ✍️ CLA |
 | [\[FEATURE\] Fad Cam Lite](https://github.com/anonfaded/FadCam/issues/194) 💬 9 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | 2.9k | 🟢 beginner | 2026-11-27 |  |
 | [\[Feature\] Compatibility issue with Spring Boot 3.5.x + Spring Cloud 2025.0.0 + Spring Cloud Alibaba 2025.0.0.…](https://github.com/apache/dubbo/issues/15996) 💬 5 | [apache/dubbo](https://github.com/apache/dubbo) | 41.6k | 🟡 help wanted | 2026-11-26 | ✍️ CLA · [📘 guide](https://github.com/apache/dubbo/blob/HEAD/CONTRIBUTING.md) |
 | [A failed transition to INACTIVE is retried forever](https://github.com/camunda/camunda/issues/52251) 💬 3 | [camunda/camunda](https://github.com/camunda/camunda) | 4.4k | 🟢 beginner | 2026-11-26 | ✍️ CLA · [📘 guide](https://github.com/camunda/camunda/blob/HEAD/CONTRIBUTING.md) |
@@ -31,7 +31,6 @@
 | [Vulnerability webhook notification has incorrect notification level](https://github.com/DependencyTrack/dependency-track/issues/1698) 💬 3 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | 4.5k | 🟡 help wanted | 2026-11-25 | 🔏 DCO · [📘 guide](https://github.com/DependencyTrack/dependency-track/blob/HEAD/CONTRIBUTING.md) |
 | [NPE when closing StreamProcessor](https://github.com/camunda/camunda/issues/12200) 💬 4 | [camunda/camunda](https://github.com/camunda/camunda) | 4.4k | 🟢 beginner | 2026-11-24 | ✍️ CLA · [📘 guide](https://github.com/camunda/camunda/blob/HEAD/CONTRIBUTING.md) |
 | [Offline token rejected on its very first use ("refresh token issued before the client session started") when…](https://github.com/keycloak/keycloak/issues/55314) 💬 5 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.1k | 🟡 help wanted | 2026-11-23 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
-| [readme中链接失效了](https://github.com/APIJSON/APIJSON/issues/823) 💬 2 | [APIJSON/APIJSON](https://github.com/APIJSON/APIJSON) | 18.4k | 🟡 help wanted | 2026-11-23 | [📘 guide](https://github.com/APIJSON/APIJSON/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]\[Zeta\] Slot-request retry blocks the Hazelcast completion thread and retries three times without backoff](https://github.com/apache/seatunnel/issues/13350) 💬 4 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-23 | ✍️ CLA |
 | [\[Feature\]\[API\]\[Connector-V2\] Unify column default value handling across the DDL pipeline](https://github.com/apache/seatunnel/issues/13217) 💬 13 | [apache/seatunnel](https://github.com/apache/seatunnel) | 9.8k | 🟡 help wanted | 2026-11-23 | ✍️ CLA |
 | [树形组件loadtree里面配置的方法调用方式](https://github.com/jeecgboot/jimureport/issues/3651) | [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) | 8.6k | 🟡 help wanted | 2026-11-22 |  |
@@ -212,5 +211,6 @@
 | [\[Doc\]\[Task\] Could not add step to AWS EMR](https://github.com/apache/dolphinscheduler/issues/16963) 💬 2 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-08-07 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] \[SeaTunnel\] SeaTunnel streaming job status incorrect & task cannot be stopped from DolphinScheduler](https://github.com/apache/dolphinscheduler/issues/17786) 💬 14 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-08-07 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
 | [Support for removing metrics registered by CaffeineCacheMetrics](https://github.com/micrometer-metrics/micrometer/issues/5297) 💬 13 | [micrometer-metrics/micrometer](https://github.com/micrometer-metrics/micrometer) | 4.9k | 🟡 help wanted | 2026-08-07 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/micrometer-metrics/micrometer/blob/HEAD/CONTRIBUTING.md) |
+| [When creating an input, have graylog show a note if the selected port is already in use](https://github.com/Graylog2/graylog2-server/issues/15953) 💬 5 | [Graylog2/graylog2-server](https://github.com/Graylog2/graylog2-server) | 8.2k | 🟢 beginner | 2026-08-06 | [📘 guide](https://github.com/Graylog2/graylog2-server/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 246 on the website.
+Showing the 200 most recently updated. See all 244 on the website.

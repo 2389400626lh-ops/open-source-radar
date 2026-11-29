@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**45** open issues (23 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**46** open issues (24 labeled for beginners) across **13** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-11-29 15:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 23:58 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -32,6 +32,7 @@
 | [\[Roadmap\] Pairs and spread trading foundation](https://github.com/OpenByteInc/QuantDinger/issues/253) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.1k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[Roadmap\] Portfolio strategies and scheduled rebalancing](https://github.com/OpenByteInc/QuantDinger/issues/252) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.1k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[Roadmap\] Dynamic universe and point-in-time stock screening](https://github.com/OpenByteInc/QuantDinger/issues/251) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.1k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
+| [Add CI for jupyter notebook example 'workflow_by_code.ipynb'](https://github.com/microsoft/qlib/issues/1278) 💬 8 | [microsoft/qlib](https://github.com/microsoft/qlib) | 50.7k | 🟢 beginner | 2026-09-01 |  |
 | [book_offers RPC does not validate domain existence](https://github.com/XRPLF/rippled/issues/6589) 💬 1 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-06 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
 | [AMMHelpers: Add defensive 'XRPL_ASSERT' for denominator in 'ammAssetOut'](https://github.com/XRPLF/rippled/issues/6661) 💬 1 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-05 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Account linking process with Gocardless times out before completion](https://github.com/actualbudget/actual/issues/4460) 💬 21 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.5k | 🟢 beginner | 2026-08-04 | 🤖 disclose AI use · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |

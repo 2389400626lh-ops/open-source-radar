@@ -1,10 +1,10 @@
 # PHP issues
 
-**125** open issues (66 labeled for beginners) across **41** active PHP projects.
+**128** open issues (68 labeled for beginners) across **42** active PHP projects.
 
 [PHP quickstart](../../languages/php.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/php.xml)
 
-> Updated automatically on **2026-11-28 23:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-29 15:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Create a diagnostic utility](https://github.com/PHPMailer/PHPMailer/issues/612) 💬 23 | [PHPMailer/PHPMailer](https://github.com/PHPMailer/PHPMailer) | 22.4k | 🟡 help wanted | 2026-11-29 |  |
+| [Demo data: one active fundraiser with real bidding depth](https://github.com/ChurchCRM/CRM/issues/12106) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
+| [Demo data: widen group membership and add small groups](https://github.com/ChurchCRM/CRM/issues/12105) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
+| [Demo data: give the demo a season of event and attendance history](https://github.com/ChurchCRM/CRM/issues/12103) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-29 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Embed images when sending HTML E-Mail](https://github.com/nextcloud/server/issues/13557) 💬 6 | [nextcloud/server](https://github.com/nextcloud/server) | 37.7k | 🟢 beginner | 2026-11-28 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-11-28 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
 | [Missing translations for Armenian (hy)](https://github.com/symfony/symfony/issues/68519) | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-11-28 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -41,7 +45,6 @@
 | [Reset Password Notifications](https://github.com/ChurchCRM/CRM/issues/2238) 💬 8 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Use Cart to Set Properties](https://github.com/ChurchCRM/CRM/issues/4355) 💬 3 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Flag members in printed Directory](https://github.com/ChurchCRM/CRM/issues/4615) 💬 6 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Create New Admin account on successful installation.](https://github.com/ChurchCRM/CRM/issues/5327) 💬 6 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟢 beginner | 2026-11-14 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Enable import-extension and TypeScript type-import rules](https://github.com/LibreSign/libresign/issues/9501) | [LibreSign/libresign](https://github.com/LibreSign/libresign) | 852 | 🟡 help wanted | 2026-11-14 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/LibreSign/libresign/blob/HEAD/CONTRIBUTING.md) |
 | [Enable import sorting while preserving import side effects](https://github.com/LibreSign/libresign/issues/9500) | [LibreSign/libresign](https://github.com/LibreSign/libresign) | 852 | 🟡 help wanted | 2026-11-14 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/LibreSign/libresign/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\]Subscribe FreshRSS's logs itself as rss](https://github.com/FreshRSS/FreshRSS/issues/6839) 💬 3 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16.7k | 🟡 help wanted | 2026-11-09 | [📘 guide](https://github.com/FreshRSS/FreshRSS/blob/HEAD/CONTRIBUTING.md) |

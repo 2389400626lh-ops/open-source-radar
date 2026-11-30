@@ -1,10 +1,10 @@
 # Scala issues
 
-**31** open issues (15 labeled for beginners) across **17** active Scala projects.
+**32** open issues (15 labeled for beginners) across **17** active Scala projects.
 
 [Scala quickstart](../../languages/scala.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/scala.xml)
 
-> Updated automatically on **2026-11-29 23:58 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-11-30 17:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [perf: measure whether exporting the output schema with every native batch matters outside microbenchmarks](https://github.com/apache/datafusion-comet/issues/7790) | [apache/datafusion-comet](https://github.com/apache/datafusion-comet) | 1.3k | 🟡 help wanted | 2026-11-30 | ✍️ CLA · [📘 guide](https://github.com/apache/datafusion-comet/blob/HEAD/CONTRIBUTING.md) |
 | ['ValueEnum.findValues' fails with 'NoSuchMethodError' starting with Scala 3.10.2 (macro uses compiler interna…](https://github.com/lloydmeta/enumeratum/issues/477) | [lloydmeta/enumeratum](https://github.com/lloydmeta/enumeratum) | 1.2k | 🟡 help wanted | 2026-11-23 | [📘 guide](https://github.com/lloydmeta/enumeratum/blob/HEAD/CONTRIBUTING.md) |
 | [Automate version discovery for bundled tools / tool modules](https://github.com/com-lihaoyi/mill/issues/7844) | [com-lihaoyi/mill](https://github.com/com-lihaoyi/mill) | 2.8k | 🟡 help wanted | 2026-11-12 |  |
 | [Support Typst raw blocks](https://github.com/scalameta/scalafmt/issues/5245) 💬 4 | [scalameta/scalafmt](https://github.com/scalameta/scalafmt) | 1.5k | 🟡 help wanted | 2026-11-11 | [📘 guide](https://github.com/scalameta/scalafmt/blob/HEAD/CONTRIBUTING.md) |

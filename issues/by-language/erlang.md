@@ -1,10 +1,10 @@
 # Erlang issues
 
-**24** open issues (0 labeled for beginners) across **2** active Erlang projects.
+**23** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-11-30 17:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-01 08:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -35,4 +35,3 @@
 | [asn1: BER decoding accepts empty and redundant INTEGER and ENUMERATED contents](https://github.com/erlang/otp/issues/11850) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: a REAL component equal to its DEFAULT is always encoded](https://github.com/erlang/otp/issues/11887) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: PER encodes a DEFAULT extension addition whose value equals the default](https://github.com/erlang/otp/issues/11886) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
-| [Can emqx cluster provide a docker swarm mode demo? Currently only the single-machine cluster deployed in dock…](https://github.com/emqx/emqx/issues/6002) 💬 2 | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-06-04 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |

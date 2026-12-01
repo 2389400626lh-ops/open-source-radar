@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**45** open issues (23 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**44** open issues (22 labeled for beginners) across **12** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-11-30 17:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-01 08:32 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -35,7 +35,6 @@
 | [\[Roadmap\] Dynamic universe and point-in-time stock screening](https://github.com/OpenByteInc/QuantDinger/issues/251) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.1k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [book_offers RPC does not validate domain existence](https://github.com/XRPLF/rippled/issues/6589) 💬 1 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-06 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
 | [AMMHelpers: Add defensive 'XRPL_ASSERT' for denominator in 'ammAssetOut'](https://github.com/XRPLF/rippled/issues/6661) 💬 1 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-05 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
-| [\[Bug\]: Account linking process with Gocardless times out before completion](https://github.com/actualbudget/actual/issues/4460) 💬 21 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.6k | 🟢 beginner | 2026-08-04 | 🤖 disclose AI use · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [TypeError: 'NoneType' object is not iterable](https://github.com/saleor/saleor/issues/17891) 💬 1 | [saleor/saleor](https://github.com/saleor/saleor) | 23.6k | 🟡 help wanted | 2026-08-04 | [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [No type validation on the 'ip' field in doConnect](https://github.com/XRPLF/rippled/issues/6744) 💬 3 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-04 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |
 | [Missing type validation for 'secret' in validation_create](https://github.com/XRPLF/rippled/issues/6763) 💬 2 | [XRPLF/rippled](https://github.com/XRPLF/rippled) | 5.3k | 🟢 beginner | 2026-08-03 | [📘 guide](https://github.com/XRPLF/rippled/blob/HEAD/CONTRIBUTING.md) |

@@ -3027,6 +3027,8 @@ class BeginnerHubTests(unittest.TestCase):
         self.assertIn("Fresh &lt;one&gt;", hub)
         self.assertNotIn("Old one", hub)
         self.assertNotIn("Hard one", hub)
+        # The hub's stamp is a <time> like the language and topic pages it links to.
+        self.assertIn('Updated <time datetime="2026-11-08T10:00:00Z">2026-11-08 10:00 UTC</time>.</p>', hub)
 
     def test_new_this_week_caps_issues_per_repo(self):
         repositories = {"a/b": {"language": "Go", "buckets": []}, "c/d": {"language": "Go", "buckets": []}}
@@ -3101,6 +3103,20 @@ class LanguagePageTests(unittest.TestCase):
         self.assertIn("in 1 active Rust project, 1 opened in the last 7 days. Updated", page)
         self.assertIn('opened <time datetime="2026-11-28">2 days ago</time>', fresh)
         self.assertIn('opened <time datetime="2026-11-10">2 weeks ago</time>', old)
+
+    def test_the_updated_stamp_is_a_time_element(self):
+        import tempfile
+
+        repositories = {"a/b": {"language": "Rust", "buckets": ["cli"]}}
+        issues = [{"repo": "a/b", "level": "beginner", "created": "2026-11-20", "title": "T", "url": "https://x/1"}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_language_pages({"Rust": "rust"}, repositories, issues, "2026-12-01T08:32:13+00:00")
+            radar.render_topic_pages({"cli": "CLI tools"}, repositories, issues, "2026-12-01T08:32:13+00:00")
+            rust = (Path(tmp) / "site" / "beginner" / "rust" / "index.html").read_text(encoding="utf-8")
+            cli = (Path(tmp) / "site" / "beginner" / "topic" / "cli" / "index.html").read_text(encoding="utf-8")
+        stamp = '. Updated <time datetime="2026-12-01T08:32:13+00:00">2026-12-01 08:32 UTC</time>.</p>'
+        self.assertIn(stamp, rust)
+        self.assertIn(stamp, cli)
 
     def test_pages_link_sibling_languages_and_topics(self):
         import tempfile

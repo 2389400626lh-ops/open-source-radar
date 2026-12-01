@@ -1198,6 +1198,19 @@ class UpdatedTimeTests(unittest.TestCase):
                 self.assertTrue(stamp.endswith(f">{generated_at[:10]} {generated_at[11:16]} UTC</time>"))
 
 
+class RenderableMonthTests(unittest.TestCase):
+    def test_only_real_months_render(self):
+        self.assertTrue(radar._renderable_month("2026-11"))
+        self.assertFalse(radar._renderable_month("2026-13"))
+        self.assertFalse(radar._renderable_month("latest"))
+
+    def test_near_misses_of_the_month_format_are_rejected(self):
+        # Archive files are globbed as NNNN-NN, but these still must not slip through.
+        for month in ("2026-00", "2026-1", "2026-11-01", "0000-01", ""):
+            with self.subTest(month=month):
+                self.assertFalse(radar._renderable_month(month))
+
+
 class CommentWordsTests(unittest.TestCase):
     def test_no_comments_reads_as_untouched(self):
         self.assertEqual(radar._comment_words(0), "no comments yet")

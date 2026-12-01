@@ -3466,6 +3466,21 @@ class StatsSnapshotTests(unittest.TestCase):
         self.assertEqual(snapshot["maintainer_replied_share"], 0.333)
 
 
+class XmlTextTests(unittest.TestCase):
+    def test_drops_characters_xml_forbids_and_keeps_whitespace(self):
+        self.assertEqual(radar._xml_text("a\x00b\x0bc\x1fd\ufffee\uffff"), "abcde")
+        self.assertEqual(radar._xml_text("line\nnext\ttab\r\n"), "line\nnext\ttab\r\n")
+
+    def test_keeps_characters_outside_the_bmp_and_output_parses(self):
+        import xml.etree.ElementTree as ET
+
+        cleaned = radar._xml_text("fix \U0001f41b in caf\u00e9\x08")
+        self.assertEqual(cleaned, "fix \U0001f41b in caf\u00e9")
+        element = ET.Element("title")
+        element.text = cleaned
+        self.assertEqual(ET.fromstring(ET.tostring(element)).text, cleaned)
+
+
 class ReadmeFactsTests(unittest.TestCase):
     def test_readme_discovery_numbers_match_config(self):
         import tomllib

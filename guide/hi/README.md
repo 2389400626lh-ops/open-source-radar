@@ -4,7 +4,7 @@
 
 पहली बार इसे क्रम से पढ़ें। प्रत्येक अध्याय के अंत में एक छोटी चेकलिस्ट दी गई है, जिसे आप बाद में दोबारा देख सकते हैं।
 
-[English version](../README.md) · अध्याय 1, 3 से 10 का हिंदी अनुवाद उपलब्ध है; अध्याय 2 अभी अंग्रेज़ी में है।
+[English version](../README.md) · अध्याय 1, 3 से 10, FAQ और शब्दावली का हिंदी अनुवाद उपलब्ध है; अध्याय 2 अभी अंग्रेज़ी में है।
 
 | # | अध्याय | आप क्या सीखेंगे |
 | --- | --- | --- |
@@ -21,6 +21,7 @@
 
 यह भी उपयोगी है:
 
+- [नए योगदानकर्ताओं के लिए सामान्य सवाल (FAQ)](faq.md): issue कैसे claim करें, कोई जवाब न दे तो क्या करें, CLA और DCO से जुड़े समाधान, और merge conflicts।
 - [शब्दावली](glossary.md): fork, upstream, rebase, squash, CI, DCO और अन्य शब्दों का एक-लाइन में अर्थ।
 - [Language quickstarts](../../languages/README.md): प्रत्येक programming language में प्रोजेक्ट आम तौर पर कैसे build और test किए जाते हैं।
 - [Issue index](../../issues/README.md): language और topic के अनुसार sorted खुले और unclaimed issues, जिन्हें अपने-आप refresh किया जाता है।

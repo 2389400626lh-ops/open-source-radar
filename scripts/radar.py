@@ -1366,9 +1366,7 @@ def render_gsoc_page(owners: Iterable[str], issues: list[dict[str, Any]], genera
     """
     wanted = {owner.lower() for owner in owners}
     items = [i for i in issues if i["level"] == "beginner" and i["repo"].split("/")[0].lower() in wanted]
-    if not _write_beginner_page(
-        "beginner/gsoc/", "Google Summer of Code", items, {"level": "beginner"}, None, generated_at
-    ):
+    if not _write_beginner_page("beginner/gsoc/", "Google Summer of Code", items, None, None, generated_at):
         return 0
     return len(items)
 
@@ -1409,7 +1407,7 @@ def _write_beginner_page(
     rel: str,
     label: str,
     items: list[dict[str, Any]],
-    live_params: dict[str, str],
+    live_params: dict[str, str] | None,
     feed: str | None,
     generated_at: str,
     related: tuple[str, list[tuple[str, str]]] | None = None,
@@ -1420,6 +1418,7 @@ def _write_beginner_page(
     ``related`` is (heading, [(label, slug), ...]) for sibling pages under the same parent folder,
     so a reader can hop from Python to Go without going back to the hub. Labels carry the issue count.
     ``quickstart`` is a languages/<name>.md file name to link next to the guide.
+    ``live_params`` is the live site query that shows the same issues, or None if there is none.
     """
     if not items:
         return False
@@ -1427,7 +1426,8 @@ def _write_beginner_page(
     up = "../" * rel.count("/")
     projects = len({issue["repo"] for issue in items})
     url = f"{SITE_URL}{rel}"
-    live = f"{SITE_URL}?{urllib.parse.urlencode(live_params)}"
+    # None when the live site has no filter for this page (GSoC), so we don't link to "these".
+    live = f"{SITE_URL}?{urllib.parse.urlencode(live_params)}" if live_params else None
     name = html.escape(label)
     title = f"Beginner {name} issues for your first open source contribution"
     issue_word = "issue" if len(items) == 1 else "issues"
@@ -1535,7 +1535,8 @@ def _write_beginner_page(
         + (f", {quiet} with no comments yet" if quiet else "")
         + (f", {fresh} opened in the last 7 days" if fresh else "")
         + f". Updated {updated_time(generated_at)}.</p>",
-        f'      <p><a href="{html.escape(live, quote=True)}">Filter these on the live site</a> · '
+        "      <p>"
+        + (f'<a href="{html.escape(live, quote=True)}">Filter these on the live site</a> · ' if live else "")
         + (f'<a href="{up}feeds/{feed}">RSS feed</a> · ' if feed else "")
         + '<a href="https://github.com/TanbirRamim/open-source-radar/tree/main/guide">'
         "First contribution guide</a>"
@@ -1553,8 +1554,13 @@ def _write_beginner_page(
         # Pages cap at 50 rows; say so, or readers think the lede count is wrong.
         *(
             [
-                f'    <p class="muted">Showing the newest {LANGUAGE_PAGE_LIMIT} of {len(items)}. '
-                f'<a href="{html.escape(live, quote=True)}">See all {len(items)} on the live site</a>.</p>'
+                f'    <p class="muted">Showing the newest {LANGUAGE_PAGE_LIMIT} of {len(items)}.'
+                + (
+                    f' <a href="{html.escape(live, quote=True)}">See all {len(items)} on the live site</a>.'
+                    if live
+                    else ""
+                )
+                + "</p>"
             ]
             if len(items) > LANGUAGE_PAGE_LIMIT
             else []

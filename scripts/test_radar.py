@@ -2959,6 +2959,19 @@ class StatsArchiveTests(unittest.TestCase):
                 )
 
 
+class SectionHeadingTests(unittest.TestCase):
+    def test_heading_links_its_anchor_and_escapes_the_text(self):
+        heading = radar.section_heading("cpp", "C & C++")
+        self.assertIn('<h2 id="cpp">C &amp; C++ ', heading)
+        self.assertIn('href="#cpp"', heading)
+        self.assertIn('aria-label="Link to the C &amp; C++ section"', heading)
+
+    def test_quotes_in_the_text_cannot_break_out_of_the_aria_label(self):
+        heading = radar.section_heading("quotes", 'Say "hi"')
+        self.assertIn('aria-label="Link to the Say &quot;hi&quot; section"', heading)
+        self.assertEqual(heading.count('"'), 8)
+
+
 class BeginnerHubTests(unittest.TestCase):
     def test_hub_links_every_page_with_counts_and_is_in_sitemap(self):
         import tempfile

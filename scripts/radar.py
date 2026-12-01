@@ -2080,6 +2080,10 @@ def render_sitemap(
     path = ROOT / "site" / "sitemap.xml"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(ET.tostring(urlset, encoding="utf-8", xml_declaration=True) + b"\n")
+    # robots.txt lets crawlers find the sitemap without a manual submission.
+    (path.parent / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8"
+    )
 
 
 def render_projects(

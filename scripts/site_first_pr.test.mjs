@@ -98,3 +98,13 @@ test("each step gets a # link to its own anchor so it can be shared", () => {
     assert.equal(link.attrs["aria-label"], `firstPr.stepLink: ${step.id}`);
   });
 });
+
+test("theme-color tags match the home page so the bar color can't drift", () => {
+  const home = readFileSync(new URL("../site/index.html", import.meta.url), "utf8");
+  const themeColors = (page) => [...page.matchAll(/<meta name="theme-color"[^>]*>/g)].map((m) => m[0]);
+  const expected = themeColors(home);
+  assert.equal(expected.length, 2, "home page should have a light and a dark theme-color");
+  assert.ok(expected.some((tag) => tag.includes("prefers-color-scheme: light")));
+  assert.ok(expected.some((tag) => tag.includes("prefers-color-scheme: dark")));
+  assert.deepEqual(themeColors(html), expected);
+});

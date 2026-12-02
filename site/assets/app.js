@@ -294,8 +294,8 @@
       const countLabel = `${issueCount} ${t(filtered.length === 1 ? "title.issue" : "title.issues")}`;
       const scope = values.repo || values.language;
       document.title = scope
-        ? `${scope} · ${countLabel} · Open Source Radar`
-        : `${countLabel} · Open Source Radar`;
+        ? `${scope} | ${countLabel} | Open Source Radar`
+        : `${countLabel} | Open Source Radar`;
     }
 
     shareView.hidden = !hasFilter;

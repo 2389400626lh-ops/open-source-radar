@@ -1,10 +1,10 @@
 # PowerShell issues
 
-**23** open issues (13 labeled for beginners) across **7** active PowerShell projects.
+**22** open issues (12 labeled for beginners) across **7** active PowerShell projects.
 
 [PowerShell quickstart](../../languages/powershell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/powershell.xml)
 
-> Updated automatically on **2026-12-11 22:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-12 21:36 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [bandizip@8.0: download failed](https://github.com/ScoopInstaller/Extras/issues/19745) 💬 1 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-11 |  |
+| [bandizip@8.0: download failed](https://github.com/ScoopInstaller/Extras/issues/19767) 💬 1 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-12 |  |
+| [ida-free@8.4.240527: download failed](https://github.com/ScoopInstaller/Extras/issues/19346) 💬 2 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-12 |  |
 | [CISA.MS.AAD.6.1 fails for verified subdomains that inherit the password policy of their root domain](https://github.com/maester365/maester/issues/2918) 💬 4 | [maester365/maester](https://github.com/maester365/maester) | 1.2k | 🟢 beginner | 2026-12-10 | [📘 guide](https://github.com/maester365/maester/blob/HEAD/.github/CONTRIBUTING.md) |
 | [qq-nt@9.9.33.260813: download failed](https://github.com/ScoopInstaller/Extras/issues/19602) 💬 2 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-09 |  |
 | [\[Feature\] - Block Flash activation in Office documents - Microsoft Secure Score](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/278) 💬 2 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-12-09 |  |
@@ -21,10 +22,8 @@
 | [Entra section 7 policies can produce inaccurate results if two privileged users have the same name](https://github.com/cisagov/ScubaGear/issues/2541) 💬 3 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [q-dir@12.85: download failed](https://github.com/ScoopInstaller/Extras/issues/19461) 💬 5 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-23 |  |
 | [pov-ray@3.7.0: download failed](https://github.com/ScoopInstaller/Extras/issues/19428) 💬 4 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-20 |  |
-| [ida-free@8.4.240527: download failed](https://github.com/ScoopInstaller/Extras/issues/19346) 💬 1 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-15 |  |
 | [ScubaPermissions helper: Support Dynamic Parameters - Part 9](https://github.com/cisagov/ScubaGear/issues/2537) | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-11-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Power Platform Provider: Support Dynamic Parameters - Part 8](https://github.com/cisagov/ScubaGear/issues/2536) | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-11-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
-| [Power BI Provider: Support Dynamic Parameters - Part 7](https://github.com/cisagov/ScubaGear/issues/2535) | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-11-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] - "Add Prevent automatic download of applications associated with device metadata" to Windows User…](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/233) 💬 3 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-11-03 |  |
 | [Proposal: Create a new Defender policy to disable PowerShell access to inboxes from non-administrative users](https://github.com/cisagov/ScubaGear/issues/1418) 💬 2 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-10-28 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Enhance UpdateCachedConditionalAccessPolicyByName functional test helper to make Entra tests more resilient](https://github.com/cisagov/ScubaGear/issues/2191) 💬 4 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-10-19 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |

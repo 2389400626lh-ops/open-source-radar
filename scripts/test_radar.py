@@ -4442,6 +4442,18 @@ class ReadmeFactsTests(unittest.TestCase):
                     f"{path.name} should link guide/{lang}/README.md, not the English guide",
                 )
 
+    def test_translated_readmes_mirror_the_first_screen(self):
+        # Translations keep every external link and badge from the English first screen.
+        root = Path(__file__).resolve().parent.parent
+        readme = (root / "README.md").read_text(encoding="utf-8")
+        english = set(re.findall(r"\]\((https://[^)\s]+)\)", readme[: readme.index("</div>")]))
+        self.assertTrue(english)
+        for path in sorted(root.glob("README.*.md")):
+            text = path.read_text(encoding="utf-8")
+            head = text[: text.index("</div>")]
+            missing = english - set(re.findall(r"\]\((https://[^)\s]+)\)", head))
+            self.assertFalse(missing, f"{path.name} first screen is missing {sorted(missing)}")
+
 
 class RadarStarLinkTests(unittest.TestCase):
     ISSUE = MappingProxyType(

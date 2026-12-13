@@ -1,10 +1,10 @@
 # Vue issues
 
-**21** open issues (13 labeled for beginners) across **8** active Vue projects.
+**22** open issues (14 labeled for beginners) across **9** active Vue projects.
 
 [Vue quickstart](../../languages/vue.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/vue.xml)
 
-> Updated automatically on **2026-12-12 21:36 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-13 20:37 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Show humidity (and other extra values) for temperature sensors whose type isn't in additionalSensors](https://github.com/mainsail-crew/mainsail/issues/2755) 💬 2 | [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) | 2.3k | 🟢 beginner | 2026-12-12 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/mainsail-crew/mainsail/blob/HEAD/CONTRIBUTING.md) |
 | [Improve public documents sharing](https://github.com/Smaug6739/Alexandrie/issues/608) | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\]: Grey option for main and secondary color theme](https://github.com/FreeTubeApp/FreeTube/issues/2600) 💬 7 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 22.7k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/FreeTubeApp/FreeTube/blob/HEAD/CONTRIBUTING.md) |
 | [Instance-level custom CSS (or permalink-disable flag) for published documents](https://github.com/Smaug6739/Alexandrie/issues/795) 💬 1 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 4k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/Smaug6739/Alexandrie/blob/HEAD/CONTRIBUTING.md) |

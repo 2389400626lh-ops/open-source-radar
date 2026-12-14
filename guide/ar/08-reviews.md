@@ -69,4 +69,4 @@ git fetch upstream && git switch main && git rebase upstream/main && git push
 - [ ] حافظت على نطاق طلب السحب صغيرًا ومحددًا.
 - [ ] تابعت حالة طلب السحب بأدب، وبحد أقصى مرة واحدة في الأسبوع.
 
-التالي: [الاستمرار بعد أول مساهمة](../09-keep-going.md) (English)
+التالي: [الاستمرار بعد أول مساهمة](09-keep-going.md)

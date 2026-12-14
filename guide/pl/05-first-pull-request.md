@@ -136,4 +136,4 @@ To sprawdza się tylko przy małych zmianach tekstu. Wszystko, co wymaga budowan
 - [ ] Wiadomość commita jest zgodna z konwencją projektu i odwołuje się do zgłoszenia.
 - [ ] Szablon PR jest wypełniony.
 
-Dalej: [Zasady, które należy sprawdzić przed rozpoczęciem](../06-rules-before-you-start.md)
+Dalej: [Zasady, które należy sprawdzić przed rozpoczęciem](06-rules-before-you-start.md)

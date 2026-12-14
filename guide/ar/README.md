@@ -12,7 +12,7 @@
 | 4   | [العثور على مشكلة يمكنك إنهاؤها](04-find-an-issue.md)                   |
 | 5   | [أول Pull Request خطوة بخطوة](05-first-pull-request.md)                 |
 | 6   | [قواعد تتحقق منها قبل البدء](06-rules-before-you-start.md)              |
-| 7   | [التواصل مع المشرفين](../07-communication.md) (English)                 |
+| 7   | [التواصل مع المشرفين](07-communication.md)                               |
 | 8   | [مراجعة طلبات السحب والملاحظات والرفض](08-reviews.md)                  |
 | 9   | [الاستمرار بعد أول مساهمة](../09-keep-going.md) (English)               |
 | 10  | [قراءة قاعدة شيفرة جديدة](../10-reading-a-codebase.md) (English)        |

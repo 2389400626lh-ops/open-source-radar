@@ -11,7 +11,7 @@ Praktyczna droga od „Chcę wnieść swój wkład” do „Mój pull request zo
 | 2 | [Konfiguracja narzędzi](02-setup.md) |
 | 3 | [Wybór projektu](03-choose-a-project.md) |
 | 4 | [Znajdowanie zadania, które możesz ukończyć](04-find-an-issue.md) |
-| 5 | [Twój pierwszy pull request krok po kroku](../05-first-pull-request.md) (English) |
+| 5 | [Twój pierwszy pull request krok po kroku](05-first-pull-request.md) |
 | 6 | [Zasady, które należy sprawdzić przed rozpoczęciem](../06-rules-before-you-start.md) (English) |
 | 7 | [Rozmowy z opiekunami projektu](../07-communication.md) (English) |
 | 8 | [Recenzje, opinie i odrzucenie zmian](../08-reviews.md) (English) |

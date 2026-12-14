@@ -64,4 +64,4 @@ Jeśli udało Ci się przejść przez wszystkie trzy kroki, zadanie ma prawdopod
 - [ ] Odtworzyłem/odtworzyłam problem albo dokładnie wiem, gdzie należy wprowadzić zmianę.
 - [ ] Opiekunowie projektu nie debatują już nad wyborem podejścia.
 
-Dalej: [Twój pierwszy pull request krok po kroku](../05-first-pull-request.md)
+Dalej: [Twój pierwszy pull request krok po kroku](05-first-pull-request.md)

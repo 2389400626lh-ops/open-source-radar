@@ -7,7 +7,7 @@
 | # | פרק |
 | --- | --- |
 | 1 | [למה לתרום, ומה נחשב תרומה](01-why-contribute.md) |
-| 2 | [Set up your tools](../02-setup.md) (English) |
+| 2 | [הגדרת כלי העבודה](02-setup.md) |
 | 3 | [בחירת פרויקט](03-choose-a-project.md) |
 | 4 | [Find an issue you can finish](../04-find-an-issue.md) (English) |
 | 5 | [Your first pull request, step by step](../05-first-pull-request.md) (English) |

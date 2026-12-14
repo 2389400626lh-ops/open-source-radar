@@ -1,10 +1,10 @@
 # Ruby issues
 
-**70** open issues (48 labeled for beginners) across **25** active Ruby projects.
+**69** open issues (46 labeled for beginners) across **26** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-13 20:37 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,13 +13,13 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Upload with tags with tag with a hyphen symbol creates multiple tags](https://github.com/manyfold3d/manyfold/issues/2704) 💬 10 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-12-11 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
-| ['source:' metatag is case sensitive / DText search links convert search to lowercase](https://github.com/e621ng/glutamate/issues/553) 💬 2 | [e621ng/glutamate](https://github.com/e621ng/glutamate) | 611 | 🟢 beginner | 2026-12-11 |  |
 | [Allow priority to be globally disabled/ignored](https://github.com/bensheldon/good_job/issues/1065) 💬 3 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/bensheldon/good_job/blob/HEAD/CONTRIBUTING.md) |
+| ['as:' option in associations overrides expected struct class](https://github.com/hanakai-rb/rom/issues/701) | [hanakai-rb/rom](https://github.com/hanakai-rb/rom) | 2.1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/hanakai-rb/rom/blob/HEAD/CONTRIBUTING.md) |
 | [Full translation into Portuguese](https://github.com/manyfold3d/manyfold/issues/2797) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟡 help wanted | 2026-12-01 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add ability to modify PR rather than just add comments](https://github.com/danger/danger/issues/825) 💬 5 | [danger/danger](https://github.com/danger/danger) | 5.7k | 🟡 help wanted | 2026-11-29 |  |
 | [Account deactivation bypasses cleanup for messages already deleted by the other party](https://github.com/lobsters/lobsters/issues/2239) | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-29 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Deleted story title appears in the canonical link of a logged-out 404 response](https://github.com/lobsters/lobsters/issues/2241) 💬 1 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-29 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
-| [Feature Request to add chatwoot directly install in plesk apps](https://github.com/chatwoot/chatwoot/issues/6911) 💬 7 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41.4k | 🟢 beginner | 2026-11-19 | [📘 guide](https://github.com/chatwoot/chatwoot/blob/HEAD/CONTRIBUTING.md) |
+| [Feature Request to add chatwoot directly install in plesk apps](https://github.com/chatwoot/chatwoot/issues/6911) 💬 7 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41.5k | 🟢 beginner | 2026-11-19 | [📘 guide](https://github.com/chatwoot/chatwoot/blob/HEAD/CONTRIBUTING.md) |
 | [Bump anubis cookie expiration on login, also generate](https://github.com/lobsters/lobsters/issues/2283) 💬 2 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-18 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [bokeh.embed.components get stuck in PyCall.without_gvl block](https://github.com/red-data-tools/pycall.rb/issues/92) 💬 1 | [red-data-tools/pycall.rb](https://github.com/red-data-tools/pycall.rb) | 1.1k | 🟡 help wanted | 2026-11-10 |  |
 | [Add optional date for collections](https://github.com/manyfold3d/manyfold/issues/4827) 💬 3 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-11-09 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -27,7 +27,7 @@
 | [Can't edit S3 bucket settings after creating library](https://github.com/manyfold3d/manyfold/issues/4826) 💬 4 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-11-07 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [When removing a tag from all models, a blank filter remains on reload](https://github.com/manyfold3d/manyfold/issues/3618) 💬 1 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-11-07 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Link-Preview / Rich Link Preview](https://github.com/manyfold3d/manyfold/issues/4642) 💬 4 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-11-07 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
-| [\[CW-2868\] Integration for Microsoft Teams](https://github.com/chatwoot/chatwoot/issues/1655) 💬 13 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41.4k | 🟢 beginner | 2026-11-04 | [📘 guide](https://github.com/chatwoot/chatwoot/blob/HEAD/CONTRIBUTING.md) |
+| [\[CW-2868\] Integration for Microsoft Teams](https://github.com/chatwoot/chatwoot/issues/1655) 💬 13 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41.5k | 🟢 beginner | 2026-11-04 | [📘 guide](https://github.com/chatwoot/chatwoot/blob/HEAD/CONTRIBUTING.md) |
 | [Debug for SMTP on system's tenants](https://github.com/decidim/decidim/issues/6544) 💬 3 | [decidim/decidim](https://github.com/decidim/decidim) | 1.9k | 🟢 beginner | 2026-11-04 |  |
 | [\[BUG\]: Comments parsed in PRs in Contributions tab](https://github.com/24pullrequests/24pullrequests/issues/3533) 💬 3 | [24pullrequests/24pullrequests](https://github.com/24pullrequests/24pullrequests) | 1.7k | 🟡 help wanted | 2026-11-04 | 🤖 disclose AI use · [📘 guide](https://github.com/24pullrequests/24pullrequests/blob/HEAD/CONTRIBUTING.md) |
 | [Cortex XQL](https://github.com/github-linguist/linguist/issues/7304) | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-11-03 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
@@ -81,4 +81,3 @@
 | [Print via Bambuddy](https://github.com/manyfold3d/manyfold/issues/6443) | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-06-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Print via Bambu developer mode](https://github.com/manyfold3d/manyfold/issues/6442) | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-06-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Print via RepRapFirmware API](https://github.com/manyfold3d/manyfold/issues/6438) | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-06-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
-| [The javascript is too damn big!](https://github.com/manyfold3d/manyfold/issues/5025) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-06-17 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |

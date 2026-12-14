@@ -4,7 +4,7 @@
 
 [Zig quickstart](../../languages/zig.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/zig.xml)
 
-> Updated automatically on **2026-12-13 20:37 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [add code action that simplifies variable initialization](https://github.com/zigtools/zls/issues/2098) 💬 5 | [zigtools/zls](https://github.com/zigtools/zls) | 5.5k | 🟢 beginner | 2026-12-13 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
+| [add code action that simplifies variable initialization](https://github.com/zigtools/zls/issues/2098) 💬 5 | [zigtools/zls](https://github.com/zigtools/zls) | 5.4k | 🟢 beginner | 2026-12-13 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
 | [Add CI check to check repo for any dangerous characters or substrings in text](https://github.com/roc-lang/roc/issues/6963) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-12-10 |  |
 | [How to help users with accidental copies](https://github.com/roc-lang/roc/issues/4198) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟡 help wanted | 2026-12-10 |  |
 | [add asdf plugin to repo](https://github.com/roc-lang/roc/issues/6076) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-12-03 |  |

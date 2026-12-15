@@ -74,7 +74,29 @@ test("shortcuts dialog lists every key the page handles", () => {
 test("? and the footer button open the dialog, not while typing", () => {
   assert.match(html, /id="shortcuts-open"/);
   assert.match(app, /getElementById\("shortcuts-open"\)\.addEventListener\("click", \(\) => shortcuts\.showModal\(\)\)/);
-  assert.match(app, /event\.key === "\?" &&\s*!shortcuts\.open &&\s*!\["INPUT", "SELECT", "TEXTAREA"\]/);
+  const { document, dialog, press } = loadKeydown();
+
+  const editable = { tagName: "DIV", isContentEditable: true };
+  document.activeElement = editable;
+
+  for (const key of ["/", "?"]) {
+    assert.equal(press(key).defaultPrevented, false);
+    assert.equal(document.activeElement, editable);
+    assert.equal(dialog.open, false);
+  }
+  document.activeElement = { tagName: "BODY" };
+  assert.equal(press("?").defaultPrevented, true);
+  assert.equal(dialog.open, true);
+});
+
+test("single-key shortcuts do nothing inside a contenteditable", () => {
+  const { document, press } = loadKeydown(3);
+  const editable = { tagName: "DIV", isContentEditable: true };
+  document.activeElement = editable;
+  for (const key of ["j", "k", "h", "s", "r"]) {
+    assert.equal(press(key).defaultPrevented, false, key);
+    assert.equal(document.activeElement, editable, key);
+  }
 });
 
 test("every locale translates the dialog", () => {

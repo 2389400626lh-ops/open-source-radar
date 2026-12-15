@@ -1006,13 +1006,19 @@
       cards[next]?.querySelector(".issue-title")?.focus();
     }
 
+    // Shortcuts stay out of the way while the user is typing in a field or contenteditable.
+    const isTyping = (element) =>
+      element?.isContentEditable === true ||
+      ["INPUT", "SELECT", "TEXTAREA"].includes(element?.tagName);
+
     document.addEventListener("keydown", (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
+      const typing = isTyping(document.activeElement);
 
       if (
         event.key === "?" &&
         !shortcuts.open &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         event.preventDefault();
         shortcuts.showModal();
@@ -1020,7 +1026,7 @@
 
       if (
         event.key === "/" &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         event.preventDefault();
         form.elements.q.focus();
@@ -1029,8 +1035,7 @@
       if (
         event.key === "j" &&
         !shortcuts.open &&
-        !document.activeElement?.isContentEditable &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         event.preventDefault();
         focusIssue(1);
@@ -1039,8 +1044,7 @@
       if (
         event.key === "k" &&
         !shortcuts.open &&
-        !document.activeElement?.isContentEditable &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         event.preventDefault();
         focusIssue(-1);
@@ -1049,8 +1053,7 @@
       if (
         event.key === "h" &&
         !shortcuts.open &&
-        !document.activeElement?.isContentEditable &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         // Same as pressing the card's "Hide project" button; skipped when it is hidden (?repo= view).
         const card = [...list.children].find((item) => item.contains(document.activeElement));
@@ -1064,8 +1067,7 @@
       if (
         event.key === "s" &&
         !shortcuts.open &&
-        !document.activeElement?.isContentEditable &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         // Same as pressing the card's "Save" button so aria-pressed and text stay in sync.
         const card = [...list.children].find((item) => item.contains(document.activeElement));
@@ -1083,8 +1085,7 @@
       if (
         event.key === "r" &&
         !shortcuts.open &&
-        !document.activeElement?.isContentEditable &&
-        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+        !typing
       ) {
         // Back to the full list in one key: clears every filter, the search and a ?repo= view.
         event.preventDefault();

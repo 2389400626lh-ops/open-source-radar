@@ -24,6 +24,21 @@ One. Claim the next one after your first pull request is open.
 
 Yes, but pick something you can size. If you can reproduce the problem and find the code involved within an hour, it is probably a good fit. If you get stuck, it is fine to say so on the issue and unassign yourself. See [chapter 4](04-find-an-issue.md#can-you-finish-it).
 
+### How do I keep my fork up to date?
+
+On your fork's GitHub page, choose **Sync fork → Update branch**. Then pull the updated `main` in your local clone before you start a new branch.
+
+Or, if you have [set up an `upstream` remote](05-first-pull-request.md#1-fork-and-clone) for the original repo, run these commands with a clean working tree:
+
+```bash
+git fetch upstream
+git switch main
+git merge --ff-only upstream/main
+git push origin main
+```
+
+Replace `main` if the default branch has another name. You can also skip syncing and branch straight from upstream with `git switch -c my-fix upstream/main` after the fetch, as in [chapter 5](05-first-pull-request.md#2-create-a-branch). If the merge refuses because the branches have diverged, stop rather than force-pushing. See [GitHub's fork sync guide](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork).
+
 ## Rules and paperwork
 
 ### A bot asked me to sign a CLA. Is that normal?

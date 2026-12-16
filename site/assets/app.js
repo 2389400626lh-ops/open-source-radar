@@ -377,6 +377,17 @@
     return terms;
   }
 
+  // GitHub issue search can't sort by project stars, open issue count or merge
+  // speed, so those Radar sorts fall back to recently updated.
+  const GITHUB_SORTS = {
+    new: ["created", "desc"],
+    quiet: ["comments", "asc"],
+  };
+
+  function githubSort(values) {
+    return Object.hasOwn(GITHUB_SORTS, values.sort) ? GITHUB_SORTS[values.sort] : ["updated", ""];
+  }
+
   function renderQuery(values) {
     const terms = githubQueryTerms(values);
     const current = new Set(terms);
@@ -400,7 +411,9 @@
     const url = new URL("https://github.com/search");
     url.searchParams.set("q", terms.join(" "));
     url.searchParams.set("type", "issues");
-    url.searchParams.set("s", "updated");
+    const [githubSortKey, githubOrder] = githubSort(values);
+    url.searchParams.set("s", githubSortKey);
+    if (githubOrder) url.searchParams.set("o", githubOrder);
     queryLink.href = url.toString();
   }
 

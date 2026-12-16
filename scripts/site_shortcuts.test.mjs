@@ -21,6 +21,7 @@ function loadKeydown(issueCount = 3) {
   const cards = links.map((link) => {
     const label = { tagName: "A", focus() { document.activeElement = this; } };
     const hide = { tagName: "BUTTON", hidden: false, clicks: 0, click() { this.clicks += 1; } };
+    const onlyRepo = { tagName: "BUTTON", hidden: false, clicks: 0, click() { this.clicks += 1; } };
     const save = {
       tagName: "BUTTON", hidden: false, clicks: 0, pressed: false,
       click() { this.clicks += 1; this.pressed = !this.pressed; },
@@ -29,9 +30,15 @@ function loadKeydown(issueCount = 3) {
     return {
       label,
       hide,
+      onlyRepo,
       save,
       contains: (el) => el === link || el === label,
-      querySelector: (selector) => (selector === ".hide-repo" ? hide : selector === ".save-issue" ? save : link),
+      querySelector: (selector) => (
+        selector === ".hide-repo" ? hide
+          : selector === ".only-repo" ? onlyRepo
+            : selector === ".save-issue" ? save
+              : link
+      ),
     };
   });
   const hideStatus = { textContent: "" };
@@ -93,7 +100,7 @@ test("single-key shortcuts do nothing inside a contenteditable", () => {
   const { document, press } = loadKeydown(3);
   const editable = { tagName: "DIV", isContentEditable: true };
   document.activeElement = editable;
-  for (const key of ["j", "k", "h", "s", "r"]) {
+  for (const key of ["j", "k", "h", "p", "s", "r"]) {
     assert.equal(press(key).defaultPrevented, false, key);
     assert.equal(document.activeElement, editable, key);
   }
@@ -102,7 +109,7 @@ test("single-key shortcuts do nothing inside a contenteditable", () => {
 test("every locale translates the dialog", () => {
   const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
   assert.ok(locales >= 17);
-  for (const key of ["title", "search", "clear", "next", "hide", "save", "reset", "help", "close"]) {
+  for (const key of ["title", "search", "clear", "next", "hide", "project", "save", "reset", "help", "close"]) {
     assert.equal([...i18n.matchAll(new RegExp(`"shortcuts\\.${key}": "`, "g"))].length, locales, key);
   }
 });
@@ -193,6 +200,32 @@ test("h does nothing without a focused card, in a field, or when the button is h
   assert.equal(press("h").defaultPrevented, false);
   assert.equal(press("h", { ctrlKey: true }).defaultPrevented, false);
   assert.deepEqual(cards.map((card) => card.hide.clicks), [0, 0]);
+});
+
+test("p filters to the project of the focused card", () => {
+  const { cards, links, press } = loadKeydown(3);
+  links[1].focus();
+  assert.equal(press("p").defaultPrevented, true);
+  assert.deepEqual(cards.map((card) => card.onlyRepo.clicks), [0, 1, 0]);
+  cards[2].label.focus();
+  press("p");
+  assert.equal(cards[2].onlyRepo.clicks, 1);
+});
+
+test("p does nothing without a focused card, while typing in search, with the dialog open, or when hidden", () => {
+  const { cards, dialog, document, form, links, press } = loadKeydown(2);
+  assert.equal(press("p").defaultPrevented, false);
+  document.activeElement = form.elements.q;
+  assert.equal(press("p").defaultPrevented, false);
+  links[0].focus();
+  dialog.open = true;
+  assert.equal(press("p").defaultPrevented, false);
+  dialog.open = false;
+  cards[0].onlyRepo.hidden = true;
+  assert.equal(press("p").defaultPrevented, false);
+  cards[0].onlyRepo.hidden = false;
+  assert.equal(press("p", { ctrlKey: true }).defaultPrevented, false);
+  assert.deepEqual(cards.map((card) => card.onlyRepo.clicks), [0, 0]);
 });
 
 test("s toggles save on the focused card", () => {

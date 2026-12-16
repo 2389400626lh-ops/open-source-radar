@@ -1,10 +1,10 @@
 # Zig issues
 
-**9** open issues (6 labeled for beginners) across **5** active Zig projects.
+**8** open issues (6 labeled for beginners) across **4** active Zig projects.
 
 [Zig quickstart](../../languages/zig.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/zig.xml)
 
-> Updated automatically on **2026-12-16 01:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-16 16:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -18,6 +18,5 @@
 | [add asdf plugin to repo](https://github.com/roc-lang/roc/issues/6076) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-12-03 |  |
 | [Session persistence on machine restart](https://github.com/neurosnap/zmx/issues/76) 💬 12 | [neurosnap/zmx](https://github.com/neurosnap/zmx) | 2.3k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use · [📘 guide](https://github.com/neurosnap/zmx/blob/HEAD/CONTRIBUTING.md) |
 | [Logarithm builtins for F32, F64, Dec](https://github.com/roc-lang/roc/issues/5107) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-11-05 |  |
-| [H3: is there a supported way to chain windows with REF2VA references? (chained windows + ref_images are mutua…](https://github.com/ddalcu/mlx-serve/issues/316) 💬 5 | [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) | 2.9k | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/ddalcu/mlx-serve/blob/HEAD/CONTRIBUTING.md) |
 | [Support all of WASI preview1 functions](https://github.com/mewz-project/mewz/issues/1) | [mewz-project/mewz](https://github.com/mewz-project/mewz) | 700 | 🟢 beginner | 2026-09-05 |  |
 | ['roc init'](https://github.com/roc-lang/roc/issues/3139) 💬 2 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-06-27 |  |

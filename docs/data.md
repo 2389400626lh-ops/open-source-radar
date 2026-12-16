@@ -94,7 +94,7 @@ The copy published for the website (`site/data/issues.json`, built as `site_payl
 
 - `radar_stars`: integer star count of the `TanbirRamim/open-source-radar` repository (fetched by `fetch_radar_stars`); omitted when the GitHub API request fails (also included in `data/issues.json` when available).
 - `language_slugs`: object mapping each tracked language name to its page and feed slug (for example `"Python": "python"`) for languages that have beginner issues in the current run; absent from `data/issues.json`, and empty if no language has a feed.
-- `quickstart_slugs`: object mapping tracked language names to their quickstart guide slug (only for languages with a guide under `languages/`); absent from `data/issues.json`.
+- `quickstart_slugs`: object mapping tracked language names to their quickstart guide slug (only for languages with a guide under `languages/`); absent from `data/issues.json`. The slug is the guide's file name, which can differ from the language slug: HTML and CSS both point to `html-css` (see `QUICKSTART_ALIASES`).
 - `topic_feed_slugs`: sorted list of topic slugs that have a generated RSS feed in the current run; absent from `data/issues.json`, and empty if no topic has beginner issues.
 - `topic_titles`: object mapping every configured topic slug to its display title from [`scripts/config.toml`](../scripts/config.toml) (for example `"web": "Web development"`); absent from `data/issues.json`.
 

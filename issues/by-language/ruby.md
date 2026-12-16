@@ -1,10 +1,10 @@
 # Ruby issues
 
-**69** open issues (46 labeled for beginners) across **26** active Ruby projects.
+**70** open issues (47 labeled for beginners) across **26** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-16 01:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -16,6 +16,7 @@
 | [Allow priority to be globally disabled/ignored](https://github.com/bensheldon/good_job/issues/1065) 💬 3 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/bensheldon/good_job/blob/HEAD/CONTRIBUTING.md) |
 | ['as:' option in associations overrides expected struct class](https://github.com/hanakai-rb/rom/issues/701) | [hanakai-rb/rom](https://github.com/hanakai-rb/rom) | 2.1k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/hanakai-rb/rom/blob/HEAD/CONTRIBUTING.md) |
 | [Full translation into Portuguese](https://github.com/manyfold3d/manyfold/issues/2797) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟡 help wanted | 2026-12-01 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Deleting the second copy of a private message returns 500 when its notification exists](https://github.com/lobsters/lobsters/issues/2238) | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-30 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Add ability to modify PR rather than just add comments](https://github.com/danger/danger/issues/825) 💬 5 | [danger/danger](https://github.com/danger/danger) | 5.7k | 🟡 help wanted | 2026-11-29 |  |
 | [Account deactivation bypasses cleanup for messages already deleted by the other party](https://github.com/lobsters/lobsters/issues/2239) | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-29 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Deleted story title appears in the canonical link of a logged-out 404 response](https://github.com/lobsters/lobsters/issues/2241) 💬 1 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-29 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |

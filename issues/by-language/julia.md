@@ -1,10 +1,10 @@
 # Julia issues
 
-**58** open issues (42 labeled for beginners) across **16** active Julia projects.
+**59** open issues (43 labeled for beginners) across **17** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/julia.xml)
 
-> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-16 01:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,10 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 54 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 505 | 🟢 beginner | 2026-12-14 |  |
+| [\[FR\] Make it easier to have custom labels for levels in contour plot](https://github.com/JuliaPlots/Plots.jl/issues/4531) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-15 |  |
+| [Possible hard wall boundary condition for particle?](https://github.com/qojulia/QuantumOptics.jl/issues/380) 💬 5 | [qojulia/QuantumOptics.jl](https://github.com/qojulia/QuantumOptics.jl) | 627 | 🟢 beginner | 2026-12-15 |  |
+| [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 54 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 506 | 🟢 beginner | 2026-12-14 |  |
 | [improvements for 'plotattr'](https://github.com/JuliaPlots/Plots.jl/issues/676) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-13 |  |
 | [Annotations do not pick up the Juno theme font color](https://github.com/JuliaPlots/Plots.jl/issues/2707) 💬 1 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
 | [\[FR\] Atheme, similar to Mathematica's monochrome theme](https://github.com/JuliaPlots/Plots.jl/issues/5226) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
@@ -21,12 +24,10 @@
 | [Polar plots radial axis limits. PGFPlots](https://github.com/JuliaPlots/Plots.jl/issues/1244) 💬 3 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
 | [Clean up temporary files, avoid leaking file handles](https://github.com/JuliaPlots/Plots.jl/issues/645) 💬 6 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
 | [Sparsify Data](https://github.com/JuliaPlots/Plots.jl/issues/847) 💬 4 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
-| [Draw closed hollow shapes](https://github.com/JuliaPlots/Plots.jl/issues/972) 💬 2 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
 | [\[FR\] Skip writing GR figures to disk](https://github.com/JuliaPlots/Plots.jl/issues/3513) 💬 4 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟢 beginner | 2026-12-11 |  |
 | [\[FR\] RTL text is not rendered correctly](https://github.com/JuliaPlots/Plots.jl/issues/4127) 💬 1 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
 | [\[FR\] Unicode barplot](https://github.com/JuliaPlots/Plots.jl/issues/4313) 💬 2 | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
-| [\[FR\] Make it easier to have custom labels for levels in contour plot](https://github.com/JuliaPlots/Plots.jl/issues/4531) | [JuliaPlots/Plots.jl](https://github.com/JuliaPlots/Plots.jl) | 2k | 🟡 help wanted | 2026-12-11 |  |
-| [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 596 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 597 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Tab completion of symbols](https://github.com/JuliaDebug/Debugger.jl/issues/233) 💬 3 | [JuliaDebug/Debugger.jl](https://github.com/JuliaDebug/Debugger.jl) | 515 | 🟢 beginner | 2026-12-01 |  |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.3k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |

@@ -4,7 +4,7 @@
 
 [Perl quickstart](../../languages/perl.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/perl.xml)
 
-> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-16 01:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [6.110.1 macOS ARM: OpenType fonts with CFF outlines fail to load ("No font found for …", "Unhandled fonts det…](https://github.com/ChordPro/chordpro/issues/720) 💬 2 | [ChordPro/chordpro](https://github.com/ChordPro/chordpro) | 556 | 🟡 help wanted | 2026-12-14 |  |
+| [6.110.1 macOS ARM: OpenType fonts with CFF outlines fail to load ("No font found for …", "Unhandled fonts det…](https://github.com/ChordPro/chordpro/issues/720) 💬 6 | [ChordPro/chordpro](https://github.com/ChordPro/chordpro) | 557 | 🟡 help wanted | 2026-12-15 |  |
 | [Add button to manually toggle competed(read)](https://github.com/Difegue/LANraragi/issues/1575) 💬 1 | [Difegue/LANraragi](https://github.com/Difegue/LANraragi) | 3.2k | 🟢 beginner | 2026-12-11 | ⚠️ AI restricted · [📘 guide](https://github.com/Difegue/LANraragi/blob/HEAD/CONTRIBUTING.md) |
 | [Small introduction to promises](https://github.com/mojolicious/mojo/issues/1172) 💬 4 | [mojolicious/mojo](https://github.com/mojolicious/mojo) | 2.8k | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/mojolicious/mojo/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Pdf reader with synctex](https://github.com/holzschu/a-shell/issues/1021) 💬 7 | [holzschu/a-shell](https://github.com/holzschu/a-shell) | 4.1k | 🟡 help wanted | 2026-09-14 |  |

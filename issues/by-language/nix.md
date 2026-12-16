@@ -4,7 +4,7 @@
 
 [Nix quickstart](../../languages/nix.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/nix.xml)
 
-> Updated automatically on **2026-12-14 23:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-16 01:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,7 +13,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Differences between the 'datasets' properties in zfs](https://github.com/nix-community/disko/issues/469) 💬 3 | [nix-community/disko](https://github.com/nix-community/disko) | 3.5k | 🟡 help wanted | 2026-12-12 | [📘 guide](https://github.com/nix-community/disko/blob/HEAD/CONTRIBUTING.md) |
-| [Request: nix-darwin module support](https://github.com/Infinidoge/nix-minecraft/issues/225) 💬 1 | [Infinidoge/nix-minecraft](https://github.com/Infinidoge/nix-minecraft) | 645 | 🟡 help wanted | 2026-10-24 | [📘 guide](https://github.com/Infinidoge/nix-minecraft/blob/HEAD/CONTRIBUTING.md) |
+| [Request: nix-darwin module support](https://github.com/Infinidoge/nix-minecraft/issues/225) 💬 1 | [Infinidoge/nix-minecraft](https://github.com/Infinidoge/nix-minecraft) | 646 | 🟡 help wanted | 2026-10-24 | [📘 guide](https://github.com/Infinidoge/nix-minecraft/blob/HEAD/CONTRIBUTING.md) |
 | [nvim-dap pwa-node adapter leaves ${port} unresolved, causing Node attach failures](https://github.com/NotAShelf/nvf/issues/1848) 💬 9 | [NotAShelf/nvf](https://github.com/NotAShelf/nvf) | 1.7k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/NotAShelf/nvf/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Integrate cross-seed](https://github.com/kiriwalawren/nixflix/issues/360) 💬 3 | [kiriwalawren/nixflix](https://github.com/kiriwalawren/nixflix) | 644 | 🟢 beginner | 2026-10-21 |  |
 | [Integrate autobrr](https://github.com/kiriwalawren/nixflix/issues/359) 💬 1 | [kiriwalawren/nixflix](https://github.com/kiriwalawren/nixflix) | 644 | 🟢 beginner | 2026-10-21 |  |

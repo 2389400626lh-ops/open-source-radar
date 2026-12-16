@@ -1,6 +1,6 @@
 # Issue index
 
-**3165** open, unclaimed issues from **1086** active projects (1079 labeled for beginners). Updated 2026-12-14 23:29 UTC.
+**3084** open, unclaimed issues from **1078** active projects (1076 labeled for beginners). Updated 2026-12-16 01:55 UTC.
 
 Looking for a project rather than an issue? See the [projects directory](../projects/README.md).
 
@@ -8,32 +8,32 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Language | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [C++](by-language/cpp.md) | 317 | 108 | 96 |
-| [TypeScript](by-language/typescript.md) | 278 | 65 | 73 |
-| [C#](by-language/csharp.md) | 269 | 61 | 74 |
-| [Go](by-language/go.md) | 259 | 70 | 80 |
-| [Java](by-language/java.md) | 254 | 94 | 82 |
-| [Python](by-language/python.md) | 233 | 64 | 77 |
-| [Rust](by-language/rust.md) | 226 | 96 | 80 |
-| [Kotlin](by-language/kotlin.md) | 200 | 61 | 74 |
-| [C](by-language/c.md) | 171 | 25 | 53 |
-| [JavaScript](by-language/javascript.md) | 161 | 54 | 58 |
-| [PHP](by-language/php.md) | 105 | 49 | 38 |
-| [Swift](by-language/swift.md) | 100 | 41 | 54 |
-| [Shell](by-language/shell.md) | 87 | 37 | 49 |
-| [HTML](by-language/html.md) | 75 | 24 | 26 |
-| [Ruby](by-language/ruby.md) | 69 | 46 | 26 |
-| [Dart](by-language/dart.md) | 59 | 21 | 31 |
-| [Julia](by-language/julia.md) | 58 | 42 | 16 |
+| [C++](by-language/cpp.md) | 313 | 107 | 95 |
+| [TypeScript](by-language/typescript.md) | 271 | 63 | 75 |
+| [Go](by-language/go.md) | 260 | 78 | 79 |
+| [Java](by-language/java.md) | 249 | 90 | 80 |
+| [Python](by-language/python.md) | 226 | 61 | 73 |
+| [Rust](by-language/rust.md) | 220 | 97 | 79 |
+| [C#](by-language/csharp.md) | 207 | 52 | 72 |
+| [Kotlin](by-language/kotlin.md) | 202 | 64 | 74 |
+| [C](by-language/c.md) | 174 | 25 | 55 |
+| [JavaScript](by-language/javascript.md) | 162 | 54 | 59 |
+| [PHP](by-language/php.md) | 111 | 47 | 38 |
+| [Swift](by-language/swift.md) | 94 | 39 | 49 |
+| [Shell](by-language/shell.md) | 88 | 38 | 49 |
+| [Ruby](by-language/ruby.md) | 70 | 47 | 26 |
+| [HTML](by-language/html.md) | 70 | 23 | 25 |
+| [Dart](by-language/dart.md) | 60 | 24 | 33 |
+| [Julia](by-language/julia.md) | 59 | 43 | 17 |
 | [Haskell](by-language/haskell.md) | 40 | 10 | 6 |
 | [Scala](by-language/scala.md) | 32 | 13 | 17 |
-| [Erlang](by-language/erlang.md) | 24 | 0 | 2 |
+| [Lua](by-language/lua.md) | 23 | 14 | 9 |
+| [Erlang](by-language/erlang.md) | 23 | 0 | 2 |
+| [PowerShell](by-language/powershell.md) | 22 | 11 | 8 |
 | [Vue](by-language/vue.md) | 22 | 14 | 9 |
-| [Lua](by-language/lua.md) | 21 | 12 | 9 |
-| [PowerShell](by-language/powershell.md) | 20 | 12 | 7 |
-| [Clojure](by-language/clojure.md) | 16 | 14 | 7 |
+| [Clojure](by-language/clojure.md) | 18 | 16 | 7 |
 | [CSS](by-language/css.md) | 14 | 13 | 3 |
-| [Jupyter Notebook](by-language/jupyter.md) | 13 | 8 | 10 |
+| [Jupyter Notebook](by-language/jupyter.md) | 12 | 8 | 10 |
 | [OCaml](by-language/ocaml.md) | 11 | 9 | 6 |
 | [Zig](by-language/zig.md) | 9 | 6 | 5 |
 | [Nix](by-language/nix.md) | 9 | 4 | 7 |
@@ -46,17 +46,17 @@ Looking for a project rather than an issue? See the [projects directory](../proj
 
 | Topic | Issues | Beginner | Projects |
 | --- | ---: | ---: | ---: |
-| [Mobile and desktop apps](by-topic/mobile.md) | 574 | 167 | 201 |
-| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 451 | 165 | 138 |
-| [AI and machine learning](by-topic/ai-ml.md) | 373 | 118 | 138 |
-| [Developer tools](by-topic/devtools.md) | 320 | 122 | 121 |
-| [Data and databases](by-topic/data.md) | 276 | 133 | 88 |
-| [Security and privacy](by-topic/security.md) | 258 | 89 | 63 |
-| [Web development](by-topic/web.md) | 234 | 75 | 88 |
-| [Systems and embedded](by-topic/systems.md) | 179 | 63 | 48 |
-| [Games and graphics](by-topic/games-graphics.md) | 178 | 78 | 47 |
-| [Science and research](by-topic/science.md) | 70 | 28 | 19 |
-| [Documentation and education](by-topic/docs-education.md) | 65 | 29 | 19 |
-| [Finance and Web3](by-topic/finance-web3.md) | 41 | 19 | 13 |
+| [Mobile and desktop apps](by-topic/mobile.md) | 554 | 166 | 200 |
+| [Cloud, DevOps and infrastructure](by-topic/cloud-devops.md) | 471 | 172 | 141 |
+| [AI and machine learning](by-topic/ai-ml.md) | 364 | 113 | 135 |
+| [Developer tools](by-topic/devtools.md) | 317 | 121 | 125 |
+| [Data and databases](by-topic/data.md) | 279 | 135 | 85 |
+| [Security and privacy](by-topic/security.md) | 261 | 92 | 63 |
+| [Web development](by-topic/web.md) | 226 | 74 | 86 |
+| [Systems and embedded](by-topic/systems.md) | 179 | 63 | 49 |
+| [Games and graphics](by-topic/games-graphics.md) | 169 | 79 | 47 |
+| [Science and research](by-topic/science.md) | 71 | 28 | 19 |
+| [Documentation and education](by-topic/docs-education.md) | 63 | 28 | 19 |
+| [Finance and Web3](by-topic/finance-web3.md) | 40 | 18 | 12 |
 | [Accessibility](by-topic/accessibility.md) | 9 | 2 | 5 |
 | [Robotics](by-topic/robotics.md) | 8 | 2 | 6 |

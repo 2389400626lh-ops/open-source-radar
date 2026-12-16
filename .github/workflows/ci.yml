@@ -61,6 +61,8 @@ jobs:
         run: node --test scripts/site_filters_url.test.mjs
       - name: Website signals filter tests
         run: node --test scripts/site_signals.test.mjs
+      - name: Website rules and license tests
+        run: node --test scripts/site_rules.test.mjs
       - name: Saved issues checklist test
         run: node --test scripts/site_saved_copy.test.mjs
       - name: Saved issues count test

@@ -74,6 +74,7 @@ window_days = 90
 "Julia" = "julia"
 "R" = "r"
 "Vue" = "vue"
+"Svelte" = "svelte"
 "HTML" = "html"
 "CSS" = "css"
 "Jupyter Notebook" = "jupyter"

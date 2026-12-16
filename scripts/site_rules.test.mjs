@@ -11,14 +11,11 @@ function extractFunction(source, name) {
   return match[0];
 }
 
-const context = {
-  CONTRIBUTING_PATHS: new Set([
-    "CONTRIBUTING.md",
-    ".github/CONTRIBUTING.md",
-    "docs/CONTRIBUTING.md",
-    "CONTRIBUTING.rst",
-  ]),
-};
+// Read the real list from app.js so the test follows it when a path is added.
+const pathsSource = appSource.match(/  const CONTRIBUTING_PATHS = new Set\(\[[\s\S]*?\]\);/);
+assert.ok(pathsSource, "expected CONTRIBUTING_PATHS in site/assets/app.js");
+const context = {};
+vm.runInNewContext(pathsSource[0].replace("const ", "var "), context);
 
 vm.runInNewContext(
   [
@@ -43,6 +40,9 @@ test("contributing rule requires a known contributing guide path", () => {
   assert.equal(contributingPath({ contributing: "CONTRIBUTING.md" }), "CONTRIBUTING.md");
   assert.equal(contributingPath({ contributing: ".github/CONTRIBUTING.md" }), ".github/CONTRIBUTING.md");
   assert.equal(contributingPath({ contributing: "other.md" }), null);
+  for (const path of context.CONTRIBUTING_PATHS) {
+    assert.equal(matchesRules({ contributing: path }, "contributing"), true, path);
+  }
   assert.equal(matchesRules({ contributing: "CONTRIBUTING.md" }, "contributing"), true);
   assert.equal(matchesRules({ contributing: "docs/CONTRIBUTING.md" }, "contributing"), true);
   assert.equal(matchesRules({ contributing: null }, "contributing"), false);

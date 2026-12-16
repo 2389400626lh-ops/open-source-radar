@@ -94,7 +94,7 @@ Open Source Radar fixes the first part with data and the second part with a guid
 9. [Keep going](guide/09-keep-going.md)
 10. [Reading a codebase](guide/10-reading-a-codebase.md)
 
-Plus a [glossary](guide/glossary.md) and [quickstarts for 32 languages](languages/README.md).
+Plus a [glossary](guide/glossary.md) and [quickstarts for 33 languages](languages/README.md).
 
 The guide is also translated: [Español](guide/es/README.md) and [Português](guide/pt-BR/README.md) (all chapters), [हिंदी](guide/hi/README.md) (most chapters), [বাংলা](guide/bn/README.md), [Italiano](guide/it/README.md), [Tiếng Việt](guide/vi/README.md), [Polski](guide/pl/README.md), [العربية](guide/ar/README.md), [Srpski](guide/sr/README.md), [עברית](guide/he/README.md) and [Українська](guide/uk/README.md) (in progress).
 

@@ -114,6 +114,11 @@ test("every locale translates the dialog", () => {
   }
 });
 
+test("the p shortcut label is translated, not copied from English", () => {
+  const english = "Show only the focused issue's project";
+  assert.equal(i18n.split(`"shortcuts.project": "${english}"`).length - 1, 1);
+});
+
 test("j and k move between .issue-title links without wrapping", () => {
   const { body, document, links, press } = loadKeydown(3);
 

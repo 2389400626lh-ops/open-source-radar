@@ -1081,6 +1081,20 @@
       }
 
       if (
+        event.key === "p" &&
+        !shortcuts.open &&
+        !typing
+      ) {
+        // Same as pressing the card's "Only this project" button; skipped when it is hidden.
+        const card = [...list.children].find((item) => item.contains(document.activeElement));
+        const button = card?.querySelector(".only-repo");
+        if (button && !button.hidden) {
+          event.preventDefault();
+          button.click();
+        }
+      }
+
+      if (
         event.key === "s" &&
         !shortcuts.open &&
         !typing

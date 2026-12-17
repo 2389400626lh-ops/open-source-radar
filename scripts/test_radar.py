@@ -2093,6 +2093,13 @@ class RenderSmokeTests(unittest.TestCase):
             self.assertIn("**Legend:**", topic_page)
             self.assertTrue((root / "projects" / "README.md").exists())
             self.assertTrue((root / "site" / "feeds" / "python.xml").exists())
+            for rel in ("python/index.html", "topic/ai/index.html"):
+                with self.subTest(beginner_page=rel):
+                    page = (root / "site" / "beginner" / rel).read_text(encoding="utf-8")
+                    self.assertRegex(
+                        page,
+                        r'<ul class="issue-links">\s*<li><a href="https://github\.com/owner/repo/issues/1">',
+                    )
 
             generated_pages = sorted((root / "site").rglob("*.html"))
             self.assertGreater(len(generated_pages), 3)
@@ -4159,7 +4166,7 @@ class LanguagePageTests(unittest.TestCase):
             radar.render_language_pages({"Rust": "rust"}, repositories, issues, "2026-11-30T10:00:00Z")
             page = (Path(tmp) / "site" / "beginner" / "rust" / "index.html").read_text(encoding="utf-8")
         crumbs = next(line for line in page.splitlines() if 'class="crumbs"' in line)
-        self.assertLess(page.index('class="crumbs"'), page.index("<ul>"))
+        self.assertLess(page.index('class="crumbs"'), page.index('<ul class="issue-links">'))
         self.assertIn('<a href="../../">Open Source Radar</a>', crumbs)
         self.assertIn('<a href="../../beginner/">Beginner issues</a>', crumbs)
         self.assertIn('<span aria-current="page">Rust</span>', crumbs)

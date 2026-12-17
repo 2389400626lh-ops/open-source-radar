@@ -342,6 +342,7 @@ Maintainers are people with limited time. When you use this list:
 - [@AndresBarriosProgramacion26](https://github.com/AndresBarriosProgramacion26): a setting to turn off single-character keyboard shortcuts ([#932](https://github.com/TanbirRamim/open-source-radar/pull/932))
 - [@kumarayush08740-rgb](https://github.com/kumarayush08740-rgb): Polish guide, chapter 7 ([#933](https://github.com/TanbirRamim/open-source-radar/pull/933)); Hebrew guide, chapter 4 ([#945](https://github.com/TanbirRamim/open-source-radar/pull/945))
 - [@laozhej](https://github.com/laozhej): Arabic glossary ([#934](https://github.com/TanbirRamim/open-source-radar/pull/934)), Serbian chapter 5 ([#935](https://github.com/TanbirRamim/open-source-radar/pull/935))
+- [@RaunakTiwari798](https://github.com/RaunakTiwari798): the Spanish FAQ answers on syncing a fork and squashing commits ([#950](https://github.com/TanbirRamim/open-source-radar/pull/950))
 
 If you found your first issue here, starring the repository helps other newcomers find it too.
 

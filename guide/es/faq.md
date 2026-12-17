@@ -31,6 +31,22 @@ Uno. Reclama el siguiente después de abrir tu primer pull request.
 
 Sí, pero elige algo cuyo alcance puedas calcular. Si puedes reproducir el problema y encontrar el código relacionado en una hora, probablemente sea una buena opción. Si te atascas, puedes decirlo en el issue y quitarte la asignación. Consulta el [capítulo 4](04-find-an-issue.md#puedes-completarlo) (en inglés).
 
+<a id="how-do-i-keep-my-fork-up-to-date"></a>
+### ¿Cómo mantengo mi fork actualizado?
+
+En la página de tu fork en GitHub, elige **Sync fork → Update branch**. Luego haz pull del `main` actualizado en tu clon local antes de empezar una rama nueva.
+
+O, si has [configurado un remote `upstream`](05-first-pull-request.md#1-haz-fork-y-clona-el-repositorio) para el repositorio original, ejecuta estos comandos con el árbol de trabajo limpio:
+
+```bash
+git fetch upstream
+git switch main
+git merge --ff-only upstream/main
+git push origin main
+```
+
+Sustituye `main` si la rama por defecto tiene otro nombre. También puedes omitir la sincronización y crear la rama directamente desde upstream con `git switch -c mi-fix upstream/main` después del fetch, como se muestra en el [capítulo 5](05-first-pull-request.md#2-crea-una-rama). Si el merge falla porque las ramas han divergido, detente en lugar de hacer force-push. Consulta la [guía de GitHub para sincronizar forks](https://docs.github.com/es/pull-requests/how-tos/work-with-forks/syncing-a-fork).
+
 <a id="rules-and-paperwork"></a>
 ## Reglas y trámites
 
@@ -78,6 +94,21 @@ Abre la tarea que falló y busca el primer error, no el último. Ejecuta el mism
 ### El mantenedor pidió cambios. ¿Abro otro PR?
 
 No. Haz push de nuevos commits a la misma rama y el pull request se actualizará. Responde a cada comentario para que la persona que revisa sepa que ya lo atendiste. Consulta el [capítulo 8](08-reviews.md#cuando-recibes-solicitudes-de-cambios) (en inglés).
+
+<a id="the-maintainer-asked-me-to-squash-my-commits-how-do-i-do-that"></a>
+### El mantenedor me pidió que aplastara (squash) mis commits. ¿Cómo lo hago?
+
+Muchos proyectos aplastan los commits automáticamente al fusionar, así que solo tienes que hacerlo cuando te lo pide un mantenedor. Desde tu rama de PR, haz un reset suave hasta donde tu rama se separó de upstream, crea un único commit y haz force-push de forma segura:
+
+```bash
+git fetch upstream
+git branch backup-before-squash   # copia de seguridad por si acaso
+git reset --soft "$(git merge-base HEAD upstream/main)"
+git commit -m "tu mensaje de commit"
+git push --force-with-lease
+```
+
+`git reset --soft` mantiene tus cambios en el área de staging, y `--force-with-lease` evita sobrescribir commits que no hayas traído. Sustituye `main` por la rama por defecto del repositorio si usa otro nombre. Si algo va mal, `git reset --hard backup-before-squash` devuelve la rama a su estado anterior; borra la copia con `git branch -D backup-before-squash` una vez que el PR se fusione. Consulta el [capítulo 8](08-reviews.md#cuando-recibes-solicitudes-de-cambios).
 
 <a id="my-pr-has-merge-conflicts"></a>
 ### Mi PR tiene conflictos de merge.

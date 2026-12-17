@@ -11,7 +11,7 @@ Abrir el pull request es la mitad del proceso, no el final. La forma en que gest
    - **Fallo de formato o de lint:** ejecuta el formateador o el linter en local y haz commit del resultado.
    - **Falla una prueba que tocaste:** corrígela en local y vuelve a hacer push.
    - **Falla una prueba no relacionada** que también falla en la rama por defecto, o un job que parece inestable (timeouts, errores de red): indícalo en un comentario con un enlace al mismo fallo en otro lugar. No intentes arreglar fallos no relacionados en tu PR a menos que te lo pidan.
-3. Sube las correcciones como commits nuevos, salvo que el proyecto pida hacer squash.
+3. Sube las correcciones como commits nuevos, salvo que el proyecto pida hacer squash ([cómo hacer squash](faq.md#el-mantenedor-me-pidió-que-aplastara-squash-mis-commits-cómo-lo-hago)).
 
 Muchos proyectos exigen que un mantenedor apruebe las ejecuciones de CI de quienes contribuyen por primera vez. Si las comprobaciones dicen «awaiting approval», es normal: espera.
 

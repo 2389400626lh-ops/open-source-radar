@@ -1,10 +1,10 @@
 # PowerShell issues
 
-**19** open issues (11 labeled for beginners) across **7** active PowerShell projects.
+**18** open issues (10 labeled for beginners) across **6** active PowerShell projects.
 
 [PowerShell quickstart](../../languages/powershell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/powershell.xml)
 
-> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 22:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,7 +13,6 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Power Platform provider has its own copy of the OpenID environment-detection logic](https://github.com/cisagov/ScubaGear/issues/2449) | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
-| [CISA.MS.AAD.6.1 fails for verified subdomains that inherit the password policy of their root domain](https://github.com/maester365/maester/issues/2918) 💬 4 | [maester365/maester](https://github.com/maester365/maester) | 1.2k | 🟢 beginner | 2026-12-10 | [📘 guide](https://github.com/maester365/maester/blob/HEAD/.github/CONTRIBUTING.md) |
 | [qq-nt@9.9.33.260813: download failed](https://github.com/ScoopInstaller/Extras/issues/19602) 💬 2 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-09 |  |
 | [\[Feature\] - Block Flash activation in Office documents - Microsoft Secure Score](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/278) 💬 2 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-12-09 |  |
 | [Entra section 7 policies can produce inaccurate results if two privileged users have the same name](https://github.com/cisagov/ScubaGear/issues/2541) 💬 3 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |

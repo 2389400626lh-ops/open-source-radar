@@ -1,10 +1,10 @@
 # Zig issues
 
-**9** open issues (6 labeled for beginners) across **5** active Zig projects.
+**8** open issues (6 labeled for beginners) across **4** active Zig projects.
 
 [Zig quickstart](../../languages/zig.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/zig.xml)
 
-> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 22:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,12 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [1.10.0: DeepSeek-V4.1-Flash-1214 2.7bpw decodes ~12% slower than 1.9.3 on a 64 GB Mac (DSpark accepts fewer t…](https://github.com/beamivalice/sushi/issues/1147) 💬 1 | [beamivalice/sushi](https://github.com/beamivalice/sushi) | 695 | 🟡 help wanted | 2026-12-16 | 🤖 disclose AI use · [📘 guide](https://github.com/beamivalice/sushi/blob/HEAD/CONTRIBUTING.md) |
 | [add code action that simplifies variable initialization](https://github.com/zigtools/zls/issues/2098) 💬 5 | [zigtools/zls](https://github.com/zigtools/zls) | 5.4k | 🟢 beginner | 2026-12-13 | 📄 AI policy · [📘 guide](https://github.com/zigtools/zls/blob/HEAD/CONTRIBUTING.md) |
 | [Add CI check to check repo for any dangerous characters or substrings in text](https://github.com/roc-lang/roc/issues/6963) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-12-10 |  |
 | [How to help users with accidental copies](https://github.com/roc-lang/roc/issues/4198) | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟡 help wanted | 2026-12-10 |  |
 | [add asdf plugin to repo](https://github.com/roc-lang/roc/issues/6076) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-12-03 |  |
 | [Session persistence on machine restart](https://github.com/neurosnap/zmx/issues/76) 💬 12 | [neurosnap/zmx](https://github.com/neurosnap/zmx) | 2.3k | 🟡 help wanted | 2026-11-22 | 🤖 disclose AI use · [📘 guide](https://github.com/neurosnap/zmx/blob/HEAD/CONTRIBUTING.md) |
 | [Logarithm builtins for F32, F64, Dec](https://github.com/roc-lang/roc/issues/5107) 💬 4 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-11-05 |  |
-| [Support all of WASI preview1 functions](https://github.com/mewz-project/mewz/issues/1) | [mewz-project/mewz](https://github.com/mewz-project/mewz) | 701 | 🟢 beginner | 2026-09-05 |  |
+| [Support all of WASI preview1 functions](https://github.com/mewz-project/mewz/issues/1) | [mewz-project/mewz](https://github.com/mewz-project/mewz) | 700 | 🟢 beginner | 2026-09-05 |  |
 | ['roc init'](https://github.com/roc-lang/roc/issues/3139) 💬 2 | [roc-lang/roc](https://github.com/roc-lang/roc) | 6.4k | 🟢 beginner | 2026-06-27 |  |

@@ -4550,7 +4550,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-25T19:45:28+00:00"
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "JuliaSymbolics/Symbolics.jl": {
     "ai": "none",
@@ -4558,7 +4558,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-25T19:45:28+00:00"
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "Julian/lean.nvim": {
     "ai": "none",
@@ -7708,9 +7708,10 @@
     "cla": false,
     "dco": false,
     "files": [
+      "AGENTS.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-25T19:48:33+00:00"
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "SciProgCentre/kmath": {
     "ai": "none",
@@ -11634,7 +11635,7 @@
       ".github/pull_request_template.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-10-26T11:22:06+00:00"
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "apache/superset": {
     "ai": "none",
@@ -20256,6 +20257,14 @@
       "CONTRIBUTING.md"
     ],
     "scanned_at": "2026-12-14T23:23:01+00:00"
+  },
+  "fzlzjerry/wechat-antirecall": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [],
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "g1eny0ung/hugo-theme-dream": {
     "ai": "none",
@@ -34028,7 +34037,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-07T00:06:58+00:00"
+    "scanned_at": "2026-12-17T21:58:03+00:00"
   },
   "pyrefly-org/pyrefly": {
     "ai": "policy",
@@ -36865,7 +36874,7 @@
     "files": [
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-21T22:55:25+00:00"
+    "scanned_at": "2026-12-17T21:58:04+00:00"
   },
   "sharkdp/bat": {
     "ai": "none",
@@ -41957,6 +41966,16 @@
       "CONTRIBUTING.md"
     ],
     "scanned_at": "2026-10-27T22:05:01+00:00"
+  },
+  "webbrain-one/webbrain": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": true,
+    "dco": false,
+    "files": [
+      "docs/CONTRIBUTING.md"
+    ],
+    "scanned_at": "2026-12-17T21:58:04+00:00"
   },
   "webinstall/webi-installers": {
     "ai": "none",

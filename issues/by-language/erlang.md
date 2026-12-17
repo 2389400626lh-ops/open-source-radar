@@ -4,7 +4,7 @@
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 22:04 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,8 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [QoS 2 PUBREC with a negative reason code (&gt;= 0x80) is treated as success](https://github.com/emqx/emqx/issues/20529) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-16 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
-| [Will message is not published when a protocol-error DISCONNECT closes the connection (MQTT-3.1.2-8)](https://github.com/emqx/emqx/issues/20530) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-16 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
+| [Will message is not published when a protocol-error DISCONNECT closes the connection (MQTT-3.1.2-8)](https://github.com/emqx/emqx/issues/20530) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-17 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [Gateway connection crashes log the full exception reason and stacktrace](https://github.com/emqx/emqx/issues/20487) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-14 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [Malformed MQTT frames on TCP/TLS listeners are counted as packet too large](https://github.com/emqx/emqx/issues/20482) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-14 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [SIGTERM sent to a port program's os_pid right after open_port/2 returns is silently discarded](https://github.com/erlang/otp/issues/12234) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
@@ -37,3 +36,4 @@
 | [asn1: a REAL component equal to its DEFAULT is always encoded](https://github.com/erlang/otp/issues/11887) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: PER encodes a DEFAULT extension addition whose value equals the default](https://github.com/erlang/otp/issues/11886) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: BER code for a component relation constraint inside a CHOICE uses an unbound ObjFun](https://github.com/erlang/otp/issues/11885) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
+| [asn1: BER table dispatch emits no row when the type is reached through an object field](https://github.com/erlang/otp/issues/11884) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

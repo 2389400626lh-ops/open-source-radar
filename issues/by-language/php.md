@@ -1,10 +1,10 @@
 # PHP issues
 
-**106** open issues (45 labeled for beginners) across **38** active PHP projects.
+**106** open issues (47 labeled for beginners) across **38** active PHP projects.
 
 [PHP quickstart](../../languages/php.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/php.xml)
 
-> Updated automatically on **2026-12-16 16:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,12 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Profile config creation is not made in a transaction](https://github.com/nextcloud/server/issues/35774) 💬 1 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bug\]: Button to reset password not phrased well](https://github.com/nextcloud/server/issues/43632) 💬 2 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-16 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing translations for Burmese (my)](https://github.com/symfony/symfony/issues/51897) 💬 3 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
-| [Add link to grade inquiry notification&email](https://github.com/Submitty/Submitty/issues/13490) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 819 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [Implement span type](https://github.com/open-telemetry/opentelemetry-php/issues/2201) | [open-telemetry/opentelemetry-php](https://github.com/open-telemetry/opentelemetry-php) | 925 | 🟡 help wanted | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/open-telemetry/opentelemetry-php/blob/HEAD/CONTRIBUTING.md) |
+| [Scrolling Issue in Grader View](https://github.com/Submitty/Submitty/issues/13232) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 821 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
+| [Add link to grade inquiry notification&email](https://github.com/Submitty/Submitty/issues/13490) 💬 4 | [Submitty/Submitty](https://github.com/Submitty/Submitty) | 821 | 🟢 beginner | 2026-12-16 | [📘 guide](https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: database table column lengths mismatch in 'oc_files_trash' vs 'oc_filecache' causes deletion errors](https://github.com/nextcloud/server/issues/34983) 💬 3 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bug\]: NC28: "SSL CA bundle not found" in the logs, calendar subscriptions not updated](https://github.com/nextcloud/server/issues/43276) 💬 3 | [nextcloud/server](https://github.com/nextcloud/server) | 37.9k | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/server/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing translations for Welsh (cy)](https://github.com/symfony/symfony/issues/51903) 💬 2 | [symfony/symfony](https://github.com/symfony/symfony) | 31.5k | 🟢 beginner | 2026-12-15 | [📘 guide](https://github.com/symfony/symfony/blob/HEAD/CONTRIBUTING.md) |
@@ -26,9 +29,6 @@
 | [Report fatal PHP crashes, and name the real cause when an upgrade shuts down](https://github.com/ChurchCRM/CRM/issues/13507) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Scope the daily telemetry dedupe markers per install](https://github.com/ChurchCRM/CRM/issues/13506) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [Count one failed database upgrade once in the error totals](https://github.com/ChurchCRM/CRM/issues/13505) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Count churches that failed setup, not failed attempts](https://github.com/ChurchCRM/CRM/issues/13504) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Count setup as completed for every install method, not only the wizard](https://github.com/ChurchCRM/CRM/issues/13503) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
-| [Record a backup restore as a restore, not as starting fresh](https://github.com/ChurchCRM/CRM/issues/13502) | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1k | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/ChurchCRM/CRM/blob/HEAD/CONTRIBUTING.md) |
 | [List LibreSign in beginner-friendly open source directories](https://github.com/LibreSign/libresign/issues/8284) 💬 6 | [LibreSign/libresign](https://github.com/LibreSign/libresign) | 850 | 🟢 beginner | 2026-12-15 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/LibreSign/libresign/blob/HEAD/CONTRIBUTING.md) |
 | [Use Trusted Types API in JS to prevent XSS](https://github.com/PrivateBin/PrivateBin/issues/1716) | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟡 help wanted | 2026-12-14 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Inline images removed from the editor stay attached to replies and drafts](https://github.com/freescout-help-desk/freescout/issues/5932) | [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | 4.7k | 🟡 help wanted | 2026-12-14 |  |

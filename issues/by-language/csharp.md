@@ -1,10 +1,10 @@
 # C# issues
 
-**262** open issues (62 labeled for beginners) across **74** active C# projects.
+**261** open issues (62 labeled for beginners) across **74** active C# projects.
 
 [C# quickstart](../../languages/csharp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-16 16:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,10 +13,10 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Address race in PerformanceCounterLib](https://github.com/dotnet/runtime/issues/90803) 💬 11 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-16 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
-| [\[API Proposal\]: Read an environment variable without expansion](https://github.com/dotnet/runtime/issues/132366) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-16 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [High Contention in MemoryCache _cacheSize Updates Causing Performance Degradation](https://github.com/dotnet/runtime/issues/111959) 💬 18 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-12-16 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [New save name picking based on existing saves works weirdly with selection](https://github.com/Revolutionary-Games/Thrive/issues/7695) | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-16 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
 | [FluentFTP.GnuTLS: Windows ARM64 binaries so x64 and ARM64 are covered on Windows and Linux](https://github.com/robinrodricks/FluentFTP/issues/1889) 💬 5 | [robinrodricks/FluentFTP](https://github.com/robinrodricks/FluentFTP) | 3.4k | 🟡 help wanted | 2026-12-16 |  |
+| [Passenger in Ukrainian](https://github.com/Zaneris/passenger/issues/3182) 💬 1 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 1.9k | 🟡 help wanted | 2026-12-16 | [📘 guide](https://github.com/Zaneris/passenger/blob/HEAD/CONTRIBUTING.md) |
 | [\[mono\] Implement pinvoke-detach-1.cs tests on Windows](https://github.com/dotnet/runtime/issues/43093) 💬 7 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟢 beginner | 2026-12-15 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Slider TickMarkLabels do not display correctly when the label contains a space](https://github.com/MudBlazor/MudBlazor/issues/14039) 💬 2 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
 | [MudAutocomplete changes its width when showing progress indicator](https://github.com/MudBlazor/MudBlazor/issues/11013) 💬 3 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-12-14 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -117,6 +117,7 @@
 | [Add ability to leverage StackExchange.Redis.CommandFlags via IDistributedCache or IDistributedRedisCache (new)](https://github.com/dotnet/aspnetcore/issues/41948) 💬 28 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
 | [AbstractSuppressionCodeFixProvider replaces LF with CRLF](https://github.com/dotnet/roslyn/issues/69358) 💬 8 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Analyzer for cases when the 'Dispose()' pattern is introduced after the fact](https://github.com/dotnet/runtime/issues/70188) 💬 4 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
+| [Test failure: System.Linq.Tests.SequenceTests.Numbers_ProduceExpectedSequence](https://github.com/dotnet/runtime/issues/127125) 💬 3 | [dotnet/runtime](https://github.com/dotnet/runtime) | 18.5k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/runtime/blob/HEAD/CONTRIBUTING.md) |
 | [Nullable DateTimeOffset .Value is executed locally in F#](https://github.com/dotnet/efcore/issues/14013) 💬 12 | [dotnet/efcore](https://github.com/dotnet/efcore) | 14.8k | 🟡 help wanted | 2026-11-18 | ✍️ CLA · [📘 guide](https://github.com/dotnet/efcore/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add 'ReferenceAssemblies.Net.Net110' to Microsoft.CodeAnalysis.Testing](https://github.com/dotnet/roslyn/issues/86477) 💬 1 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-11-17 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [Support for new Material You guidelines](https://github.com/MudBlazor/MudBlazor/issues/3332) 💬 13 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) | 10.7k | 🟡 help wanted | 2026-11-17 | [📘 guide](https://github.com/MudBlazor/MudBlazor/blob/HEAD/CONTRIBUTING.md) |
@@ -182,7 +183,6 @@
 | [Invalid 'CS8648' When the 'using' statement is inside a try-catch block](https://github.com/dotnet/roslyn/issues/85891) 💬 5 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 20.8k | 🟡 help wanted | 2026-10-07 | ✍️ CLA · [📘 guide](https://github.com/dotnet/roslyn/blob/HEAD/CONTRIBUTING.md) |
 | [MQ: Enable Azure MCP Server to Query Recent Service Updates (e.g., Key Vault changes in last X days)](https://github.com/microsoft/mcp/issues/1073) 💬 5 | [microsoft/mcp](https://github.com/microsoft/mcp) | 3.9k | 🟡 help wanted | 2026-10-07 | [📘 guide](https://github.com/microsoft/mcp/blob/HEAD/CONTRIBUTING.md) |
 | [User Secrets broke on different first word capitalization](https://github.com/dotnet/aspnetcore/issues/8602) 💬 4 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-10-06 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
-| [Add support for numerical enum values](https://github.com/microsoft/kiota/issues/5165) 💬 12 | [microsoft/kiota](https://github.com/microsoft/kiota) | 3.9k | 🟡 help wanted | 2026-10-06 | ✍️ CLA · [📘 guide](https://github.com/microsoft/kiota/blob/HEAD/CONTRIBUTING.md) |
 | [Duplicate embedded resource error for EmbeddedResource with different LogicalNames](https://github.com/dotnet/sdk/issues/2657) 💬 4 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-10-06 |  |
 | [Workload resolver should check for WorkloadManifest.json file instead of just looking for a directory](https://github.com/dotnet/sdk/issues/21676) 💬 3 | [dotnet/sdk](https://github.com/dotnet/sdk) | 3.3k | 🟢 beginner | 2026-10-05 |  |
 | [Parblo Ninos N7 not working on MacOS 26 Tahoe](https://github.com/OpenTabletDriver/OpenTabletDriver/issues/4115) 💬 1 | [OpenTabletDriver/OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | 4.3k | 🟡 help wanted | 2026-10-04 | ⚠️ AI restricted · [📘 guide](https://github.com/OpenTabletDriver/OpenTabletDriver/blob/HEAD/CONTRIBUTING.md) |
@@ -213,4 +213,4 @@
 | [Cannot combine OneVersusAll with FieldAwareFactorizationMachine](https://github.com/dotnet/machinelearning/issues/590) 💬 9 | [dotnet/machinelearning](https://github.com/dotnet/machinelearning) | 9.4k | 🟡 help wanted | 2026-09-21 | ✍️ CLA · [📘 guide](https://github.com/dotnet/machinelearning/blob/HEAD/CONTRIBUTING.md) |
 | [CpuMath Enhancement: Preamble for hardware intrinsics implementation](https://github.com/dotnet/machinelearning/issues/830) | [dotnet/machinelearning](https://github.com/dotnet/machinelearning) | 9.4k | 🟡 help wanted | 2026-09-21 | ✍️ CLA · [📘 guide](https://github.com/dotnet/machinelearning/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 262 on the website.
+Showing the 200 most recently updated. See all 261 on the website.

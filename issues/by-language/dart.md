@@ -4,7 +4,7 @@
 
 [Dart quickstart](../../languages/dart.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/dart.xml)
 
-> Updated automatically on **2026-12-16 16:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -16,7 +16,7 @@
 | [Add receipt and price tag icons](https://github.com/openfoodfacts/smooth-app/issues/5904) 💬 8 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-12-13 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
 | [Feature: Self-hosted sync server](https://github.com/simonoppowa/OpenNutriTracker/issues/79) 💬 6 | [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | 3.2k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/simonoppowa/OpenNutriTracker/blob/HEAD/CONTRIBUTING.md) |
 | [Implement a points system with gamification](https://github.com/openfoodfacts/smooth-app/issues/20) 💬 1 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟡 help wanted | 2026-12-11 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
-| [\[FR\] press Enter anywhere in the grid view to add a new row / shift + enter a new line](https://github.com/AppFlowy-IO/AppFlowy/issues/3074) 💬 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80.5k | 🟡 help wanted | 2026-12-08 |  |
+| [\[FR\] press Enter anywhere in the grid view to add a new row / shift + enter a new line](https://github.com/AppFlowy-IO/AppFlowy/issues/3074) 💬 3 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 80.6k | 🟡 help wanted | 2026-12-08 |  |
 | [Virtual Favourites Playlist](https://github.com/finamp-app/finamp/issues/133) 💬 5 | [finamp-app/finamp](https://github.com/finamp-app/finamp) | 4.7k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/finamp-app/finamp/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] wayland下无法调出上下文菜单](https://github.com/AimesSoft/NipaPlay-Reload/issues/1173) 💬 3 | [AimesSoft/NipaPlay-Reload](https://github.com/AimesSoft/NipaPlay-Reload) | 1.9k | 🟡 help wanted | 2026-12-08 |  |
 | [PC端无法登录](https://github.com/Notsfsssf/pixez-flutter/issues/1457) 💬 3 | [Notsfsssf/pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | 13.7k | 🟡 help wanted | 2026-12-06 |  |

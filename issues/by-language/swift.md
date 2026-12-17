@@ -1,10 +1,10 @@
 # Swift issues
 
-**93** open issues (39 labeled for beginners) across **50** active Swift projects.
+**92** open issues (38 labeled for beginners) across **49** active Swift projects.
 
 [Swift quickstart](../../languages/swift.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/swift.xml)
 
-> Updated automatically on **2026-12-16 16:46 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-17 00:13 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -15,7 +15,6 @@
 | [🚀 Feature Request: Transcriptions for non-Latin script languages](https://github.com/tisfeng/Easydict/issues/458) 💬 7 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.6k | 🟢 beginner | 2026-12-13 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：增加对在线词典的支持（如MDX Server）](https://github.com/tisfeng/Easydict/issues/241) 💬 11 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.6k | 🟢 beginner | 2026-12-13 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
 | [Include Unit Testing examples](https://github.com/swiftlang/swift-embedded-examples/issues/92) 💬 3 | [swiftlang/swift-embedded-examples](https://github.com/swiftlang/swift-embedded-examples) | 1k | 🟡 help wanted | 2026-12-12 |  |
-| [P12 Certificate Support](https://github.com/xtool-org/xtool/issues/120) 💬 2 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 18.5k | 🟢 beginner | 2026-12-11 | 🤖 disclose AI use · [📘 guide](https://github.com/xtool-org/xtool/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature\] 为截图 OCR 增加关闭快门提示音的设置](https://github.com/cosZone/MoePeek/issues/135) 💬 1 | [cosZone/MoePeek](https://github.com/cosZone/MoePeek) | 897 | 🟢 beginner | 2026-12-11 |  |
 | [Extension "didn't start" when its manifest declares large content-script files](https://github.com/yetanotherbrowser/yab/issues/192) 💬 3 | [yetanotherbrowser/yab](https://github.com/yetanotherbrowser/yab) | 987 | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/yetanotherbrowser/yab/blob/HEAD/CONTRIBUTING.md) |
 | ['HTTPClientTransport' fails to build on Windows: '#if !os(Linux)' guards no longer match the 'EventSource' pl…](https://github.com/modelcontextprotocol/swift-sdk/issues/261) | [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk) | 1.6k | 🟡 help wanted | 2026-12-09 | 🤖 disclose AI use · [📘 guide](https://github.com/modelcontextprotocol/swift-sdk/blob/HEAD/CONTRIBUTING.md) |
@@ -78,9 +77,9 @@
 | [Pointer speed has no effect on trackpad on M2 and later Macs](https://github.com/linearmouse/linearmouse/issues/270) 💬 15 | [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) | 7.3k | 🟡 help wanted | 2026-10-03 | [📘 guide](https://github.com/linearmouse/linearmouse/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] BYOM Feature for FluidMeet](https://github.com/altic-dev/FluidVoice/issues/1022) 💬 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13.6k | 🟡 help wanted | 2026-10-01 | [📘 guide](https://github.com/altic-dev/FluidVoice/blob/HEAD/CONTRIBUTING.md) |
 | [🚀 功能建议：支持自定义扩展](https://github.com/tisfeng/Easydict/issues/136) 💬 6 | [tisfeng/Easydict](https://github.com/tisfeng/Easydict) | 15.6k | 🟡 help wanted | 2026-09-28 | [📘 guide](https://github.com/tisfeng/Easydict/blob/HEAD/CONTRIBUTING.md) |
-| [Linux: run SpeakType 2 end to end and report what breaks](https://github.com/karansinghgit/speaktype/issues/164) 💬 1 | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 609 | 🟡 help wanted | 2026-09-26 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
-| [Copy support info button in Settings](https://github.com/karansinghgit/speaktype/issues/161) 💬 3 | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 609 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
-| [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 609 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
+| [Linux: run SpeakType 2 end to end and report what breaks](https://github.com/karansinghgit/speaktype/issues/164) 💬 1 | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 608 | 🟡 help wanted | 2026-09-26 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
+| [Copy support info button in Settings](https://github.com/karansinghgit/speaktype/issues/161) 💬 3 | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 608 | 🟢 beginner | 2026-09-23 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
+| [Ship SpeakType on Flathub](https://github.com/karansinghgit/speaktype/issues/163) | [karansinghgit/speaktype](https://github.com/karansinghgit/speaktype) | 608 | 🟡 help wanted | 2026-09-22 | [📘 guide](https://github.com/karansinghgit/speaktype/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Add configurable Finder context menu actions and one-click compression](https://github.com/idawnlight/ShichiZip/issues/63) 💬 2 | [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) | 1k | 🟡 help wanted | 2026-09-20 |  |
 | [Add support for Raycast/Alfred](https://github.com/buresdv/Cork/issues/135) 💬 1 | [buresdv/Cork](https://github.com/buresdv/Cork) | 4.7k | 🟡 help wanted | 2026-09-19 | 📄 AI policy · [📘 guide](https://github.com/buresdv/Cork/blob/HEAD/CONTRIBUTING.md) |
 | [Feature Request: Resize Window with Ctrl + Mouse Scroll](https://github.com/pablopunk/SwiftShift/issues/98) 💬 4 | [pablopunk/SwiftShift](https://github.com/pablopunk/SwiftShift) | 679 | 🟡 help wanted | 2026-09-18 |  |

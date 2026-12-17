@@ -840,6 +840,8 @@ h2:hover > a.anchor, h2 > a.anchor:focus { opacity: .5; }
 .shortcuts h2 { margin: 0 0 0.75rem; font-size: 1.15rem; }
 .shortcuts dl { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1rem; margin: 0 0 1rem; }
 .shortcuts dd { margin: 0; }
+/* With character shortcuts off, the list fades so it doesn't read as active. */
+.shortcuts:has(#shortcuts-enabled:not(:checked)) dl { opacity: 0.55; }
 .shortcuts kbd { font-family: "JetBrains Mono", monospace; border: 1px solid currentColor; border-radius: 4px; padding: 0 0.4em; }
 .empty-hints p { font-size: inherit; color: var(--ink-soft); }
 .empty-hints ul { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }

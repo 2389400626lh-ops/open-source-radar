@@ -7,8 +7,8 @@ const html = readFileSync(new URL("../site/index.html", import.meta.url), "utf8"
 const app = readFileSync(new URL("../site/assets/app.js", import.meta.url), "utf8");
 const i18n = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
 
-function loadKeydown(issueCount = 3) {
-  const block = app.match(/    const shortcuts = document\.getElementById\("shortcuts"\);[\s\S]*?\n    \}\);\n/)?.[0];
+function loadKeydown(issueCount = 3, storage = new Map()) {
+  const block = app.match(/    const shortcuts = document\.getElementById\("shortcuts"\);[\s\S]*?document\.addEventListener\("keydown",[\s\S]*?\n    \}\);\n/)?.[0];
   assert.ok(block, "shortcuts handler is present");
   const body = { tagName: "BODY" };
   let keydown = null;
@@ -43,18 +43,23 @@ function loadKeydown(issueCount = 3) {
   });
   const hideStatus = { textContent: "" };
   const dialog = { open: false, showModal() { this.open = true; }, addEventListener() {} };
+  const toggle = {
+    checked: true,
+    addEventListener(type, handler) { if (type === "change") this.change = handler; },
+  };
   const document = {
     activeElement: body,
-    getElementById: () => dialog,
+    getElementById: (id) => id === "shortcuts-enabled" ? toggle : dialog,
     addEventListener: (type, fn) => { if (type === "keydown") keydown = fn; },
   };
   const form = {
     resets: 0,
     reset() { this.resets += 1; },
-    elements: { q: { tagName: "INPUT", value: "", focus() {}, blur() {} } },
+    elements: { q: { tagName: "INPUT", value: "", focus() { document.activeElement = this; }, blur() { document.activeElement = body; } } },
   };
   vm.runInNewContext(block, {
     document,
+    siteStorage: () => ({ getItem: (key) => storage.get(key), setItem: (key, value) => storage.set(key, value) }),
     list: { children: cards },
     form,
     hideStatus,
@@ -66,7 +71,7 @@ function loadKeydown(issueCount = 3) {
     keydown(event);
     return event;
   };
-  return { body, cards, dialog, document, form, hideStatus, links, press };
+  return { body, cards, dialog, document, form, hideStatus, links, press, toggle };
 }
 
 test("shortcuts dialog lists every key the page handles", () => {
@@ -109,7 +114,7 @@ test("single-key shortcuts do nothing inside a contenteditable", () => {
 test("every locale translates the dialog", () => {
   const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
   assert.ok(locales >= 17);
-  for (const key of ["title", "search", "clear", "next", "hide", "project", "save", "reset", "help", "close"]) {
+  for (const key of ["title", "search", "clear", "next", "hide", "project", "save", "reset", "help", "close", "enabled"]) {
     assert.equal([...i18n.matchAll(new RegExp(`"shortcuts\\.${key}": "`, "g"))].length, locales, key);
   }
 });
@@ -290,4 +295,31 @@ test("r resets every filter, but not while typing or with the dialog open", () =
   }
   assert.equal(form.resets, 2);
   assert.match(app, /addEventListener\("reset", \(\) => setTimeout\(\(\) => \{\s*form\.elements\.repo\.value = "";/);
+});
+
+test("the checkbox disables all character shortcuts and remembers the preference", () => {
+  const storage = new Map();
+  const initial = loadKeydown(2, storage);
+  assert.equal(initial.toggle.checked, true);
+  initial.toggle.checked = false;
+  initial.toggle.change();
+  const reloaded = loadKeydown(2, storage);
+  assert.equal(reloaded.toggle.checked, false);
+  reloaded.links[0].focus();
+  for (const key of ["?", "/", "j", "k", "h", "p", "s", "r"]) {
+    assert.equal(reloaded.press(key).defaultPrevented, false, key);
+    assert.equal(reloaded.document.activeElement, reloaded.links[0], key);
+  }
+  reloaded.form.elements.q.focus();
+  reloaded.form.elements.q.value = "query";
+  assert.equal(reloaded.press("Escape").defaultPrevented, true);
+  assert.equal(reloaded.form.elements.q.value, "");
+  reloaded.toggle.checked = true;
+  reloaded.toggle.change();
+  assert.equal(loadKeydown(2, storage).press("/").defaultPrevented, true);
+});
+
+test("the shortcut list fades while character shortcuts are off", () => {
+  const css = readFileSync(new URL("../site/assets/style.css", import.meta.url), "utf8");
+  assert.match(css, /\.shortcuts:has\(#shortcuts-enabled:not\(:checked\)\) dl \{ opacity: 0\.55; \}/);
 });

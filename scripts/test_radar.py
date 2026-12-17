@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import unicodedata
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -14,6 +15,7 @@ from types import MappingProxyType
 from typing import ClassVar
 from unittest.mock import call, patch
 from urllib.error import HTTPError, URLError
+from urllib.parse import unquote
 
 import radar
 
@@ -2882,6 +2884,86 @@ class GuideTranslationLinkTests(unittest.TestCase):
                             (folder / target).exists(),
                             f"links to ../{target} but {folder.name}/{target} exists",
                         )
+
+
+def _github_heading_slug(heading: str) -> str:
+    """Convert a Markdown heading into a GitHub anchor slug."""
+    plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", heading).replace("`", "")
+    chars = []
+    for ch in plain.strip().lower():
+        if ch == " ":
+            chars.append("-")
+        elif ch in ("-", "_") or unicodedata.category(ch)[0] in ("L", "M", "N"):
+            chars.append(ch)
+    return "".join(chars)
+
+
+def _markdown_heading_slugs(path: Path) -> set[str]:
+    """Return all GitHub anchor slugs generated for headings in a Markdown file."""
+    slugs: set[str] = set()
+    counts: dict[str, int] = {}
+    in_fence = False
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.lstrip().startswith(("```", "~~~")):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        # A closing "#" run only counts when space-separated, so "## C#" keeps its "#".
+        match = re.match(r"^#{1,6}\s+(.*?)(?:\s+#+)?\s*$", line)
+        if not match:
+            continue
+        base = _github_heading_slug(match.group(1))
+        idx = counts.get(base, 0)
+        counts[base] = idx + 1
+        slugs.add(base if idx == 0 else f"{base}-{idx}")
+    return slugs
+
+
+class GuideAnchorLinkTests(unittest.TestCase):
+    """Every #anchor in guide links must match a real heading in the target file (#938)."""
+
+    def test_github_slug_supports_ascii_and_unicode(self):
+        self.assertEqual(_github_heading_slug("1. Fork and clone"), "1-fork-and-clone")
+        self.assertEqual(_github_heading_slug("Claiming an issue?"), "claiming-an-issue")
+        self.assertEqual(_github_heading_slug("هل يعمل عليها أحد بالفعل؟"), "هل-يعمل-عليها-أحد-بالفعل")
+        self.assertEqual(_github_heading_slug("क्या आप इसे पूरा कर सकते हैं?"), "क्या-आप-इसे-पूरा-कर-सकते-हैं")
+
+    def test_heading_slugs_keep_trailing_hash_and_number_duplicates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "page.md"
+            page.write_text("## C#\n\n## Setup ##\n\n## Setup\n\n```\n## Not a heading\n```\n", encoding="utf-8")
+            self.assertEqual(_markdown_heading_slugs(page), {"c", "setup", "setup-1"})
+
+    def test_guide_anchor_links_match_target_headings(self):
+        guide_dir = Path(__file__).resolve().parent.parent / "guide"
+        pages = sorted(guide_dir.rglob("*.md"))
+        self.assertTrue(pages, "No guide Markdown files were found.")
+        heading_cache: dict[Path, set[str]] = {}
+        checked = 0
+        for page in pages:
+            lines = []
+            in_fence = False
+            for line in page.read_text(encoding="utf-8").splitlines():
+                if line.lstrip().startswith(("```", "~~~")):
+                    in_fence = not in_fence
+                    continue
+                if not in_fence:
+                    lines.append(line)
+            body = "\n".join(lines)
+            for target, fragment in re.findall(r"\]\((?!https?://|mailto:)([^)#\s]*)#([^)\s]+)\)", body):
+                checked += 1
+                dest = (page.parent / target).resolve() if target else page.resolve()
+                with self.subTest(source=str(page.relative_to(guide_dir)), target=target, anchor=fragment):
+                    self.assertTrue(dest.exists(), f"anchor link target {target!r} does not exist")
+                    if dest not in heading_cache:
+                        heading_cache[dest] = _markdown_heading_slugs(dest)
+                    self.assertIn(
+                        unquote(fragment),
+                        heading_cache[dest],
+                        f"#{fragment} not found in {dest.name}",
+                    )
+        self.assertGreater(checked, 0, "Expected at least one #anchor link in guide/")
 
 
 class SiteStylesheetTests(unittest.TestCase):

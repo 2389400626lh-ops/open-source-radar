@@ -271,7 +271,7 @@ Thank you to everyone who has made the radar better:
 - [@snehify](https://github.com/snehify): a sun icon for light mode on the theme toggle ([#448](https://github.com/TanbirRamim/open-source-radar/pull/448))
 - [@sulimanxo0](https://github.com/sulimanxo0): the Arabic translation of chapter 4 ([#526](https://github.com/TanbirRamim/open-source-radar/pull/526))
 - [@henrivalle](https://github.com/henrivalle): escaped backslashes in digest links and tests for the digest title length ([#541](https://github.com/TanbirRamim/open-source-radar/pull/541), [#540](https://github.com/TanbirRamim/open-source-radar/pull/540))
-- [@Phantom6Paradise7](https://github.com/Phantom6Paradise7): next-link and guide README steps in autopilot issues ([#543](https://github.com/TanbirRamim/open-source-radar/pull/543))
+- [@Phantom6Paradise7](https://github.com/Phantom6Paradise7): next-link and guide README steps in autopilot issues, and a check that guide anchor links match real headings ([#543](https://github.com/TanbirRamim/open-source-radar/pull/543), [#946](https://github.com/TanbirRamim/open-source-radar/pull/946))
 - [@Shivam-Jha007](https://github.com/Shivam-Jha007): the Bengali translation of guide chapter 9 ([#571](https://github.com/TanbirRamim/open-source-radar/pull/571))
 - [@bhargavi17507](https://github.com/bhargavi17507): `robots.txt` that points crawlers to the sitemap ([#612](https://github.com/TanbirRamim/open-source-radar/pull/612))
 - [@jonpaz7](https://github.com/jonpaz7): theme-color tags on the first PR page ([#619](https://github.com/TanbirRamim/open-source-radar/pull/619))

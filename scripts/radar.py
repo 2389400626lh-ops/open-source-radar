@@ -1667,7 +1667,7 @@ def _write_beginner_page(
         f'<span class="muted">{repo_link(issue["repo"])}, '
         + (f"{format_stars(stars[issue['repo']])} stars, " if stars and issue["repo"] in stars else "")
         + "opened "
-        f'<time datetime="{issue["created"]}">{_age_words(issue["created"], generated.date())}</time>, '
+        f'<time datetime="{html.escape(issue["created"], quote=True)}" title="{html.escape(issue["created"], quote=True)}">{_age_words(issue["created"], generated.date())}</time>, '
         f"{_comment_words(issue.get('comments', 0))}</span>"
         + (' <span class="new-tag">new</span>' if issue["created"] >= week_ago else "")
         + "</li>"

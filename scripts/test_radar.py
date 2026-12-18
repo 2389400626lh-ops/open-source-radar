@@ -4078,8 +4078,8 @@ class LanguagePageTests(unittest.TestCase):
         self.assertIn('<span class="new-tag">new</span>', fresh)
         self.assertNotIn("new-tag", old)
         self.assertIn("in 1 active Rust project, 2 with no comments yet, 1 opened in the last 7 days. Updated", page)
-        self.assertIn('opened <time datetime="2026-11-28">2 days ago</time>', fresh)
-        self.assertIn('opened <time datetime="2026-11-10">2 weeks ago</time>', old)
+        self.assertIn('opened <time datetime="2026-11-28" title="2026-11-28">2 days ago</time>', fresh)
+        self.assertIn('opened <time datetime="2026-11-10" title="2026-11-10">2 weeks ago</time>', old)
 
     def test_the_updated_stamp_is_a_time_element(self):
         import tempfile
@@ -4259,6 +4259,16 @@ class LanguagePageTests(unittest.TestCase):
         self.assertIn('<span aria-current="page">Rust</span>', crumbs)
         self.assertIn('"position": 2, "name": "Beginner issues"', page)
 
+    def test_beginner_row_time_has_title_with_created_date(self):
+        import tempfile
+
+        repositories = {"a/b": {"language": "Rust", "buckets": []}}
+        issues = [{"repo": "a/b", "level": "beginner", "created": "2026-11-28", "title": "One", "url": "https://x/1"}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_language_pages({"Rust": "rust"}, repositories, issues, "2026-11-30T10:00:00Z")
+            page = (Path(tmp) / "site" / "beginner" / "rust" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<time datetime="2026-11-28" title="2026-11-28">', page)
+
     def test_lede_count_matches_new_tags_past_the_row_limit(self):
         import re
         import tempfile
@@ -4297,7 +4307,7 @@ class LanguagePageTests(unittest.TestCase):
         self.assertTrue(shown.endswith("…"))
         self.assertLessEqual(len(radar.html.unescape(shown)), radar.BEGINNER_TITLE_MAX)
         self.assertIn(f'title="{radar.html.escape(" ".join(long.split()), quote=True)}"', long_row)
-        self.assertNotIn("title=", short_row)
+        self.assertNotIn("title=", short_row.split("</a>", 1)[0])
         self.assertIn('"name": "Support <custom> renderers and more', page)
 
     def test_age_words_reads_plainly(self):

@@ -4269,6 +4269,16 @@ class LanguagePageTests(unittest.TestCase):
             page = (Path(tmp) / "site" / "beginner" / "rust" / "index.html").read_text(encoding="utf-8")
         self.assertIn('<time datetime="2026-11-28" title="2026-11-28">', page)
 
+    def test_topic_page_rows_show_the_opened_date_on_hover(self):
+        import tempfile
+
+        repositories = {"a/b": {"language": "Rust", "buckets": ["cli"]}}
+        issues = [{"repo": "a/b", "level": "beginner", "created": "2026-11-10", "title": "One", "url": "https://x/1"}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar.render_topic_pages({"cli": "CLI tools"}, repositories, issues, "2026-11-30T10:00:00Z")
+            page = (Path(tmp) / "site" / "beginner" / "topic" / "cli" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('opened <time datetime="2026-11-10" title="2026-11-10">2 weeks ago</time>, ', page)
+
     def test_lede_count_matches_new_tags_past_the_row_limit(self):
         import re
         import tempfile

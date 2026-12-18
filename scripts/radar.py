@@ -1603,6 +1603,12 @@ def _is_docs_issue(issue: dict) -> bool:
     return any(_DOCS_LABEL.search(label) for label in issue.get("labels") or [])
 
 
+def _opened_time(created: str, today: dt.date) -> str:
+    """The "opened 3 weeks ago" age as a <time>; hovering shows the exact date (#936)."""
+    stamp = html.escape(created, quote=True)
+    return f'<time datetime="{stamp}" title="{stamp}">{_age_words(created, today)}</time>'
+
+
 def _write_beginner_page(
     rel: str,
     label: str,
@@ -1667,7 +1673,8 @@ def _write_beginner_page(
         f'<span class="muted">{repo_link(issue["repo"])}, '
         + (f"{format_stars(stars[issue['repo']])} stars, " if stars and issue["repo"] in stars else "")
         + "opened "
-        f'<time datetime="{html.escape(issue["created"], quote=True)}" title="{html.escape(issue["created"], quote=True)}">{_age_words(issue["created"], generated.date())}</time>, '
+        + _opened_time(issue["created"], generated.date())
+        + ", "
         f"{_comment_words(issue.get('comments', 0))}</span>"
         + (' <span class="new-tag">new</span>' if issue["created"] >= week_ago else "")
         + "</li>"
